@@ -19,6 +19,9 @@ from rehearsal.policy import answer_key, cascade, interval, no_check, single_mod
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
 PUBLIC_DOMAINS = ("sales", "marketing", "operations", "support", "finance", "hr")
+# The pinned harness predates Haiku 5.5 and would give it a fixed thinking budget where the
+# other 5.5 models get adaptive thinking. This puts every model on the same request shape.
+ADAPTIVE_MODELS = "haiku-5-5"
 
 
 def record(args: argparse.Namespace) -> int:
@@ -35,6 +38,8 @@ def record(args: argparse.Namespace) -> int:
         *("--model", args.model),
         *("--domains", args.domains),
         *("--export-json", str(export)),
+        *("--reasoning-effort", args.effort),
+        *("--max-concurrent", str(args.max_concurrent)),
         # The harness would otherwise re-run cut-off tasks and merge them in, which leaves
         # the request log describing attempts the export no longer contains.
         "--no-ensure-complete",
@@ -42,9 +47,10 @@ def record(args: argparse.Namespace) -> int:
     ]
     if args.tasks:
         command += ["--tasks", args.tasks]
-    if args.effort:
-        command += ["--reasoning-effort", args.effort]
-    environment = os.environ | {"AUTO_BENCH_REQUEST_LOG": str(trial_dir / REQUEST_LOG_FILE)}
+    environment = os.environ | {
+        "AUTO_BENCH_REQUEST_LOG": str(trial_dir / REQUEST_LOG_FILE),
+        "AUTO_BENCH_ADAPTIVE_MODELS": ADAPTIVE_MODELS,
+    }
     completed = subprocess.run(command, env=environment, check=False)
     if completed.returncode != 0:
         return completed.returncode
@@ -108,7 +114,12 @@ def main() -> int:
     record_parser.add_argument("--runs", type=Path, default=Path("runs"))
     record_parser.add_argument("--domains", default=",".join(PUBLIC_DOMAINS))
     record_parser.add_argument("--tasks", help="comma-separated task names; default is all")
-    record_parser.add_argument("--effort", help="reasoning effort, as the harness names it")
+    record_parser.add_argument(
+        "--effort",
+        default="medium",
+        help="reasoning effort; medium is Anthropic's default on Opus 5.5 and Haiku 5.5",
+    )
+    record_parser.add_argument("--max-concurrent", type=int, default=6)
     record_parser.add_argument("harness_args", nargs="*")
     record_parser.set_defaults(run=record)
 
