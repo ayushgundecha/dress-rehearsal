@@ -1,5 +1,7 @@
 # Dress Rehearsal
 
+**Live site: [dressrehearsal.vercel.app](https://dressrehearsal.vercel.app/)**
+
 A cheap model can do most of an agent's work if an expensive model redoes what it gets
 wrong. That only saves money when something can tell which attempts were wrong.
 
