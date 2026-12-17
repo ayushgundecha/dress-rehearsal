@@ -9,3 +9,5 @@ dist/
 node_modules/
 site/dist/
 *.ckpt/
+# Per-request timing events from the harness. No reported number is computed from them.
+runs/**/export.telemetry.events.jsonl
