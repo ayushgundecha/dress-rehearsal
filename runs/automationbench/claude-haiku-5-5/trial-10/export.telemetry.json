@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "run_id": "8180b3963c0f47b5849676aade819b15",
+  "timing": {
+    "active_seconds": 328.52703309059143,
+    "elapsed_seconds": 328.52703309059143,
+    "pause_seconds": 0.0,
+    "segments": 1
+  },
+  "throughput": {
+    "peak_rpm": 119,
+    "peak_input_tpm": 3679373,
+    "peak_output_tpm": 98622,
+    "peak_combined_tpm": 3767808,
+    "peak_inflight": 6
+  },
+  "calls": {
+    "started": 441,
+    "succeeded": 441,
+    "failed": 0,
+    "unfinished": 0,
+    "unknown_usage": 0
+  },
+  "minutes": [
+    {
+      "minute_epoch": 1797531120,
+      "requests": 63,
+      "input_tokens": 1118771,
+      "output_tokens": 27332,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531180,
+      "requests": 93,
+      "input_tokens": 2572956,
+      "output_tokens": 81319,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531240,
+      "requests": 102,
+      "input_tokens": 3359136,
+      "output_tokens": 88334,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531300,
+      "requests": 79,
+      "input_tokens": 2722254,
+      "output_tokens": 85835,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531360,
+      "requests": 90,
+      "input_tokens": 2613294,
+      "output_tokens": 81149,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531420,
+      "requests": 14,
+      "input_tokens": 790047,
+      "output_tokens": 40856,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797531480,
+      "requests": 0,
+      "input_tokens": 76120,
+      "output_tokens": 770,
+      "unknown_usage_calls": 0
+    }
+  ],
+  "modality_tokens": {
+    "text": null,
+    "image": null,
+    "audio": null,
+    "video": null
+  },
+  "multimodal_output_groups": null,
+  "coverage": {
+    "request_scope": "logical_model_calls",
+    "token_scope": "returned_normalized_usage",
+    "notes": [
+      "Observed logical model calls, not provider-enforced limits or HTTP retry counts.",
+      "Retries, backoff, prompt conversion and batch queueing are included in call latency/inflight.",
+      "Rolling windows are (t-60s, t]; RPM uses starts, TPM uses completion timestamps.",
+      "Minute buckets are UTC epoch-aligned observations, not rolling peaks; null token totals mean no reported usage in that bucket.",
+      "TPM uses returned normalized usage; cache reads/writes are included in input and reasoning in output when reported.",
+      "Usage from internal retries and calls failing before normalization is excluded from TPM; native numeric snapshots remain in the event log.",
+      "Multimodal token breakdowns are unknown; no quota limits are inferred.",
+      "Active time is the union of evaluation segments, excluding between-process pauses and export processing.",
+      "Numeric provider quota/remaining headers are retained in events only when exposed; missing headers are unknown."
+    ]
+  }
+}

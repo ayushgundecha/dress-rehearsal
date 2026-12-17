@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "run_id": "7741ab752b2e46c692b65528f28fcb76",
+  "timing": {
+    "active_seconds": 326.1482698917389,
+    "elapsed_seconds": 326.1482698917389,
+    "pause_seconds": 0.0,
+    "segments": 1
+  },
+  "throughput": {
+    "peak_rpm": 118,
+    "peak_input_tpm": 3707516,
+    "peak_output_tpm": 98144,
+    "peak_combined_tpm": 3786793,
+    "peak_inflight": 6
+  },
+  "calls": {
+    "started": 447,
+    "succeeded": 447,
+    "failed": 0,
+    "unfinished": 0,
+    "unknown_usage": 0
+  },
+  "minutes": [
+    {
+      "minute_epoch": 1797529800,
+      "requests": 71,
+      "input_tokens": 1868312,
+      "output_tokens": 45611,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797529860,
+      "requests": 109,
+      "input_tokens": 3346578,
+      "output_tokens": 84910,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797529920,
+      "requests": 108,
+      "input_tokens": 3186995,
+      "output_tokens": 85721,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797529980,
+      "requests": 88,
+      "input_tokens": 2818234,
+      "output_tokens": 85974,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797530040,
+      "requests": 61,
+      "input_tokens": 2080646,
+      "output_tokens": 77372,
+      "unknown_usage_calls": 0
+    },
+    {
+      "minute_epoch": 1797530100,
+      "requests": 10,
+      "input_tokens": 585283,
+      "output_tokens": 25347,
+      "unknown_usage_calls": 0
+    }
+  ],
+  "modality_tokens": {
+    "text": null,
+    "image": null,
+    "audio": null,
+    "video": null
+  },
+  "multimodal_output_groups": null,
+  "coverage": {
+    "request_scope": "logical_model_calls",
+    "token_scope": "returned_normalized_usage",
+    "notes": [
+      "Observed logical model calls, not provider-enforced limits or HTTP retry counts.",
+      "Retries, backoff, prompt conversion and batch queueing are included in call latency/inflight.",
+      "Rolling windows are (t-60s, t]; RPM uses starts, TPM uses completion timestamps.",
+      "Minute buckets are UTC epoch-aligned observations, not rolling peaks; null token totals mean no reported usage in that bucket.",
+      "TPM uses returned normalized usage; cache reads/writes are included in input and reasoning in output when reported.",
+      "Usage from internal retries and calls failing before normalization is excluded from TPM; native numeric snapshots remain in the event log.",
+      "Multimodal token breakdowns are unknown; no quota limits are inferred.",
+      "Active time is the union of evaluation segments, excluding between-process pauses and export processing.",
+      "Numeric provider quota/remaining headers are retained in events only when exposed; missing headers are unknown."
+    ]
+  }
+}
