@@ -2,9 +2,10 @@
 
 Two tables:
 
-    comparison       every way of serving the tasks, on the attempts every judge read
+    comparison       the cheap model first with each check deciding, on the attempts every
+                     judge read
     rehearsal curve  routing on history as the gate asks for more clean rehearsals, on
-                     every recorded attempt
+                     every recorded attempt, beside the ceiling an answer key would reach
 
 The command line prints them and the site export writes them, so both show the same numbers.
 """
@@ -68,7 +69,6 @@ def comparison(
         "expensive-only": baseline,
         "answer-key": cascade(attempts, expensive, answer_key),
         "no-check": cascade(attempts, expensive, no_check),
-        "history": route_on_history(attempts, expensive),
     }
     for name, verdicts in verdicts_by_check.items():
         policies[name] = cascade(attempts, expensive, recorded_check(verdicts, accept_at=accept_at))
@@ -91,6 +91,11 @@ def rehearsal_curve(cheap: Sequence[RunRecord], expensive: Sequence[RunRecord]) 
         )
         for asked in range(1, most + 1)
     }
+
+
+def ceiling(cheap: Sequence[RunRecord], expensive: Sequence[RunRecord]) -> Row:
+    """The answer key deciding on every recorded attempt: the most any gate could save."""
+    return _row("answer-key", cascade(cheap, expensive, answer_key), single_model(expensive))
 
 
 def _row(key: str, per_task: Mapping[str, Outcome], baseline: Mapping[str, Outcome]) -> Row:

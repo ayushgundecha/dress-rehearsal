@@ -31,7 +31,7 @@ from rehearsal.judge import (
 )
 from rehearsal.prices import request_cost
 from rehearsal.records import RunRecord
-from rehearsal.report import Row, comparison, judged_attempts, rehearsal_curve
+from rehearsal.report import Row, ceiling, comparison, judged_attempts, rehearsal_curve
 from rehearsal.site import site_data
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
@@ -107,7 +107,6 @@ LABELS = {
     "expensive-only": "{expensive} does every task",
     "answer-key": "{cheap} first, answer key decides",
     "no-check": "{cheap} first, no check",
-    "history": "{cheap} only on tasks it passed in every other trial",
 }
 
 
@@ -145,7 +144,8 @@ def score(args: argparse.Namespace) -> int:
     curve = rehearsal_curve(cheap, expensive)
     print(f"\n{args.cheap} only on tasks it passed in rehearsal, on all {len(cheap)} attempts")
     _print_rows(
-        {f"{asked} clean rehearsal{'s' if asked > 1 else ''}": row for asked, row in curve.items()},
+        {f"{asked} clean rehearsal{'s' if asked > 1 else ''}": row for asked, row in curve.items()}
+        | {"the ceiling: answer key decides": ceiling(cheap, expensive)},
         args.expensive,
     )
     return 0

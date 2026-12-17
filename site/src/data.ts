@@ -70,6 +70,8 @@ export interface Recordings {
   acceptAt: number;
   judgedAttempts: number;
   comparison: Row[];
+  /** The answer key deciding on every recorded attempt. */
+  ceiling: Row;
   rehearsalCurve: (Row & { rehearsals: number })[];
   tasks: { task: string; cheap: boolean[]; expensive: boolean[] }[];
   scenes: Scene[];

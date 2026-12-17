@@ -16,7 +16,7 @@ from rehearsal.judge import Verdict
 from rehearsal.policy import single_model
 from rehearsal.prices import request_cost, run_cost
 from rehearsal.records import RunRecord
-from rehearsal.report import Row, comparison, judged_attempts, rehearsal_curve
+from rehearsal.report import Row, ceiling, comparison, judged_attempts, rehearsal_curve
 
 
 def site_data(
@@ -40,6 +40,8 @@ def site_data(
             _row(row)
             for row in comparison(cheap, expensive, verdicts_by_check, accept_at=accept_at)
         ],
+        # The two below are scored on every recorded attempt, not only the judged ones.
+        "ceiling": _row(ceiling(cheap, expensive)),
         "rehearsalCurve": [
             _row(row) | {"rehearsals": asked}
             for asked, row in rehearsal_curve(cheap, expensive).items()

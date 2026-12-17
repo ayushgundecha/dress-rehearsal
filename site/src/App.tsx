@@ -5,9 +5,15 @@ import { Stage } from "./stage/Stage";
 function Hero() {
   const opus = row("expensive-only");
   const unchecked = row("no-check");
-  const oracle = row("answer-key");
+  const oracle = recordings.ceiling;
   const reviewer = row(LEAD_CHECK);
-  const rehearsed = row("history");
+  // The rehearsal gate that saves about what the reviewer saves, so the two can be
+  // compared on the wrong work they let through.
+  const rehearsed = recordings.rehearsalCurve.reduce((closest, candidate) =>
+    Math.abs(candidate.saved - reviewer.saved) < Math.abs(closest.saved - reviewer.saved)
+      ? candidate
+      : closest,
+  );
   const runs = recordings.cheap.runs + recordings.expensive.runs;
 
   const figures = [
@@ -17,19 +23,16 @@ function Hero() {
     },
     {
       value: perThousand(oracle.saved),
-      caption: "saved per 1,000 if an answer key picks which takes Opus redoes. No production system has one.",
+      caption:
+        "saved per 1,000 if an answer key picks which takes Opus redoes. No production system has one.",
     },
     {
       value: percent(reviewer.shippedErrors),
       caption: `of tasks ship wrong work when the best model reviewer picks instead, to save ${perThousand(reviewer.saved)}.`,
     },
     {
-      value: perThousand(rehearsed.saved),
-      caption: `saved by rehearsing first: the understudy only gets tasks it passed in two graded run-throughs. ${percent(rehearsed.correct)} of tasks come out right, ${
-        percent(rehearsed.correct) === percent(opus.correct)
-          ? "the same as Opus alone"
-          : `against ${percent(opus.correct)} for Opus alone`
-      }.`,
+      value: percent(rehearsed.shippedErrors),
+      caption: `ship wrong work for about the same saving (${perThousand(rehearsed.saved)}) when nobody reviews at all: the understudy only gets tasks it passed in ${rehearsed.rehearsals} graded rehearsals first.`,
       highlight: true,
     },
   ];

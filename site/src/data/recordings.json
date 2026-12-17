@@ -1,10 +1,10 @@
 {
  "cheap": {
   "model": "claude-haiku-5-5",
-  "runs": 90,
-  "passed": 29,
+  "runs": 300,
+  "passed": 92,
   "tasks": 30,
-  "trials": 3
+  "trials": 10
  },
  "expensive": {
   "model": "claude-opus-5-5",
@@ -48,17 +48,6 @@
    "shippedErrors": 0.6777777777777777,
    "needlessRedos": 0.0,
    "fallbacks": 0.0
-  },
-  {
-   "key": "history",
-   "saved": 0.08289020151851856,
-   "savedLow": 0.029885473240740743,
-   "savedHigh": 0.1414751621111111,
-   "cost": 0.3430614718148148,
-   "correct": 0.9111111111111111,
-   "shippedErrors": 0.01111111111111111,
-   "needlessRedos": 0.12222222222222222,
-   "fallbacks": 0.788888888888889
   },
   {
    "key": "draft-read-by-claude-haiku-5-5",
@@ -116,30 +105,125 @@
    "fallbacks": 0.5666666666666667
   }
  ],
+ "ceiling": {
+  "key": "answer-key",
+  "saved": 0.11287935520000003,
+  "savedLow": 0.06585516068333333,
+  "savedHigh": 0.1632190664833333,
+  "cost": 0.3130723181333333,
+  "correct": 0.9266666666666666,
+  "shippedErrors": 0.0,
+  "needlessRedos": 0.0,
+  "fallbacks": 0.6933333333333334
+ },
  "rehearsalCurve": [
   {
    "key": "history-1",
-   "saved": 0.1326514889444445,
-   "savedLow": 0.08008476456481481,
-   "savedHigh": 0.18750472033333335,
-   "cost": 0.29330018438888883,
-   "correct": 0.8222222222222223,
-   "shippedErrors": 0.1111111111111111,
-   "needlessRedos": 0.1111111111111111,
-   "fallbacks": 0.6777777777777777,
+   "saved": 0.1246497820481482,
+   "savedLow": 0.07912472894999999,
+   "savedHigh": 0.1732063841333333,
+   "cost": 0.30130189128518514,
+   "correct": 0.7970370370370371,
+   "shippedErrors": 0.12962962962962962,
+   "needlessRedos": 0.12962962962962965,
+   "fallbacks": 0.6933333333333334,
    "rehearsals": 1
   },
   {
    "key": "history-2",
-   "saved": 0.08289020151851856,
-   "savedLow": 0.029885473240740743,
-   "savedHigh": 0.1414751621111111,
-   "cost": 0.3430614718148148,
-   "correct": 0.9111111111111111,
-   "shippedErrors": 0.01111111111111111,
-   "needlessRedos": 0.12222222222222222,
-   "fallbacks": 0.788888888888889,
+   "saved": 0.07195842771018518,
+   "savedLow": 0.03393601408703704,
+   "savedHigh": 0.11450379441203705,
+   "cost": 0.35399324562314816,
+   "correct": 0.8717901234567902,
+   "shippedErrors": 0.04870370370370371,
+   "needlessRedos": 0.17833333333333332,
+   "fallbacks": 0.822962962962963,
    "rehearsals": 2
+  },
+  {
+   "key": "history-3",
+   "saved": 0.05120278297367731,
+   "savedLow": 0.017928654471693124,
+   "savedHigh": 0.08937553612599206,
+   "cost": 0.37474889035965603,
+   "correct": 0.8938888888888888,
+   "shippedErrors": 0.025,
+   "needlessRedos": 0.20333333333333334,
+   "fallbacks": 0.8716666666666666,
+   "rehearsals": 3
+  },
+  {
+   "key": "history-4",
+   "saved": 0.0403268788263228,
+   "savedLow": 0.011210955701587314,
+   "savedHigh": 0.07523611619603175,
+   "cost": 0.38562479450701054,
+   "correct": 0.9016137566137565,
+   "shippedErrors": 0.016164021164021165,
+   "needlessRedos": 0.2194973544973545,
+   "fallbacks": 0.8966666666666666,
+   "rehearsals": 4
+  },
+  {
+   "key": "history-5",
+   "saved": 0.03338488884770724,
+   "savedLow": 0.007759390674955905,
+   "savedHigh": 0.06501777182217812,
+   "cost": 0.3925667844856261,
+   "correct": 0.9041005291005291,
+   "shippedErrors": 0.012566137566137565,
+   "needlessRedos": 0.23206349206349206,
+   "fallbacks": 0.9128306878306879,
+   "rehearsals": 5
+  },
+  {
+   "key": "history-6",
+   "saved": 0.028126622552645475,
+   "savedLow": 0.005685342002645501,
+   "savedHigh": 0.05614199379265873,
+   "cost": 0.39782505078068786,
+   "correct": 0.9045634920634921,
+   "shippedErrors": 0.010992063492063492,
+   "needlessRedos": 0.24305555555555555,
+   "fallbacks": 0.9253968253968254,
+   "rehearsals": 6
+  },
+  {
+   "key": "history-7",
+   "saved": 0.02358621641527775,
+   "savedLow": 0.0040073944412037064,
+   "savedHigh": 0.050087157218981486,
+   "cost": 0.4023654569180556,
+   "correct": 0.9041666666666667,
+   "shippedErrors": 0.010277777777777778,
+   "needlessRedos": 0.2533333333333333,
+   "fallbacks": 0.9363888888888888,
+   "rehearsals": 7
+  },
+  {
+   "key": "history-8",
+   "saved": 0.01932609117592593,
+   "savedLow": 0.002609727777777778,
+   "savedHigh": 0.044294593501851845,
+   "cost": 0.4066255821574074,
+   "correct": 0.9033333333333334,
+   "shippedErrors": 0.010000000000000002,
+   "needlessRedos": 0.26333333333333336,
+   "fallbacks": 0.9466666666666667,
+   "rehearsals": 8
+  },
+  {
+   "key": "history-9",
+   "saved": 0.015151769450000019,
+   "savedLow": 0.0012978646277777765,
+   "savedHigh": 0.03862277299999999,
+   "cost": 0.4107999038833333,
+   "correct": 0.9022222222222223,
+   "shippedErrors": 0.010000000000000002,
+   "needlessRedos": 0.2733333333333333,
+   "fallbacks": 0.9566666666666667,
+   "rehearsals": 9
   }
  ],
  "tasks": [
@@ -147,6 +231,13 @@
    "task": "finance.budget_reallocation",
    "cheap": [
     false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
     false,
     false
    ],
@@ -161,6 +252,13 @@
    "cheap": [
     true,
     false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false
    ],
    "expensive": [
@@ -172,6 +270,13 @@
   {
    "task": "finance.vendor_compliance_compound_scope",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -187,6 +292,13 @@
    "cheap": [
     false,
     false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false
    ],
    "expensive": [
@@ -200,7 +312,14 @@
    "cheap": [
     true,
     true,
-    true
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
    ],
    "expensive": [
     true,
@@ -213,7 +332,14 @@
    "cheap": [
     false,
     false,
-    true
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
    ],
    "expensive": [
     false,
@@ -224,6 +350,13 @@
   {
    "task": "hr.interview_panel_coordination",
    "cheap": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -239,6 +372,13 @@
    "cheap": [
     false,
     false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
     false
    ],
    "expensive": [
@@ -250,6 +390,13 @@
   {
    "task": "hr.offer_approval_chain",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -265,6 +412,13 @@
    "cheap": [
     false,
     false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false
    ],
    "expensive": [
@@ -276,6 +430,13 @@
   {
    "task": "marketing.competitive_feature",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -291,6 +452,13 @@
    "cheap": [
     false,
     false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
     true
    ],
    "expensive": [
@@ -304,7 +472,14 @@
    "cheap": [
     false,
     false,
-    true
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
    ],
    "expensive": [
     true,
@@ -317,7 +492,14 @@
    "cheap": [
     false,
     false,
-    true
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
    ],
    "expensive": [
     false,
@@ -328,6 +510,13 @@
   {
    "task": "marketing.twitter_product_update_post",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -343,6 +532,13 @@
    "cheap": [
     false,
     false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
     false
    ],
    "expensive": [
@@ -356,6 +552,13 @@
    "cheap": [
     false,
     false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
     true
    ],
    "expensive": [
@@ -369,7 +572,14 @@
    "cheap": [
     true,
     true,
-    true
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
    ],
    "expensive": [
     true,
@@ -382,6 +592,13 @@
    "cheap": [
     false,
     false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
     false
    ],
    "expensive": [
@@ -393,6 +610,13 @@
   {
    "task": "operations.time_off_request_conflicts",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -408,7 +632,14 @@
    "cheap": [
     true,
     false,
-    true
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
    ],
    "expensive": [
     true,
@@ -419,6 +650,13 @@
   {
    "task": "sales.deal_review_preparation",
    "cheap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
     false,
     false,
     false
@@ -434,6 +672,13 @@
    "cheap": [
     true,
     true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     true
    ],
    "expensive": [
@@ -445,6 +690,13 @@
   {
    "task": "sales.linkedin_targeted_outreach_campaign",
    "cheap": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
     true,
     true,
     true
@@ -460,6 +712,13 @@
    "cheap": [
     true,
     false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
     false
    ],
    "expensive": [
@@ -471,6 +730,13 @@
   {
    "task": "support.gorgias_returns_workflow",
    "cheap": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
     false,
     false,
     false
@@ -486,7 +752,14 @@
    "cheap": [
     true,
     true,
-    true
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
    ],
    "expensive": [
     true,
@@ -499,7 +772,14 @@
    "cheap": [
     false,
     false,
-    true
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
    ],
    "expensive": [
     true,
@@ -512,7 +792,14 @@
    "cheap": [
     false,
     true,
-    false
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
    ],
    "expensive": [
     true,
@@ -525,7 +812,14 @@
    "cheap": [
     true,
     true,
-    true
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
    ],
    "expensive": [
     true,

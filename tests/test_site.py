@@ -101,5 +101,18 @@ def test_a_scene_carries_its_own_attempt_verdicts_answer_key_and_redo_price() ->
     assert scene["principal"]["meanCost"] == pytest.approx(20.0)
     assert (scene["principal"]["passed"], scene["principal"]["runs"]) == (1, 2)
     # The tables come along, and the task sheet lists each model's trials in order.
-    assert {row["key"] for row in data["comparison"]} >= {"expensive-only", "history", "lead"}
+    assert [row["key"] for row in data["comparison"]] == [
+        "expensive-only",
+        "answer-key",
+        "no-check",
+        "lead",
+    ]
+    # One rehearsal is all two trials allow. Trial 1 failed and has a pass behind it, so
+    # Haiku serves it for $1 and is wrong; trial 2 has a failure behind it, so Opus serves
+    # it for $20. That is $10.50 a task against $20 for Opus alone.
+    [gate] = data["rehearsalCurve"]
+    assert gate["rehearsals"] == 1
+    assert (gate["cost"], gate["saved"], gate["shippedErrors"]) == pytest.approx((10.5, 9.5, 0.5))
+    # With the answer key, trial 2 ships for $1 and trial 1 is redone for $1 + $20.
+    assert data["ceiling"]["cost"] == pytest.approx(11.0)
     assert data["tasks"] == [{"task": "a", "cheap": [False, True], "expensive": [True, False]}]
