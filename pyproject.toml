@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.13,<3.14"
 # The benchmark harness is pinned below to the commit this project was built against.
-dependencies = ["automation-bench", "pydantic>=2.12"]
+dependencies = ["anthropic", "automation-bench", "pydantic>=2.12"]
 
 [project.scripts]
 rehearsal = "rehearsal.cli:main"

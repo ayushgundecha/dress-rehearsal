@@ -6,7 +6,10 @@ import argparse
 import os
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+import anthropic
 
 from rehearsal.automationbench import (
     BENCHMARK,
@@ -15,13 +18,25 @@ from rehearsal.automationbench import (
     load_runs,
     load_trial,
 )
+from rehearsal.judge import (
+    VIEWS,
+    append_verdict,
+    ask_anthropic,
+    check_name,
+    judge,
+    load_verdicts,
+    recorded_check,
+)
 from rehearsal.policy import answer_key, cascade, interval, no_check, single_model, summarize
+from rehearsal.prices import request_cost
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
 PUBLIC_DOMAINS = ("sales", "marketing", "operations", "support", "finance", "hr")
 # The pinned harness predates Haiku 5.5 and would give it a fixed thinking budget where the
 # other 5.5 models get adaptive thinking. This puts every model on the same request shape.
 ADAPTIVE_MODELS = "haiku-5-5"
+# A judge's "more likely right than wrong". Fixed before any verdict was scored.
+ACCEPT_AT = 50
 
 
 def record(args: argparse.Namespace) -> int:
@@ -62,6 +77,28 @@ def record(args: argparse.Namespace) -> int:
     return 0
 
 
+def check(args: argparse.Namespace) -> int:
+    """Have a judge model read every recorded attempt by one model, and keep its verdicts."""
+    path: Path = args.checks / BENCHMARK / f"{check_name(args.view, args.judge)}.jsonl"
+    judged = {(verdict.task, verdict.trial) for verdict in load_verdicts(path)}
+    attempts = [
+        run
+        for run in load_runs(args.runs / BENCHMARK)
+        if run.model == args.model and not run.aborted and (run.task, run.trial) not in judged
+    ][: args.limit]
+
+    ask = ask_anthropic(anthropic.Anthropic())
+    spent = 0.0
+    with ThreadPoolExecutor(max_workers=args.max_concurrent) as pool:
+        verdicts = pool.map(lambda run: judge(ask, run, args.view, args.judge), attempts)
+        # Verdicts are written as they arrive, so an interrupted run resumes where it stopped.
+        for verdict in verdicts:
+            append_verdict(path, verdict)
+            spent += request_cost(verdict.judge, verdict.usage)
+    print(f"recorded {len(attempts)} verdicts in {path} for ${spent:.2f}")
+    return 0
+
+
 def score(args: argparse.Namespace) -> int:
     """Print what each way of serving the recorded tasks costs and delivers."""
     runs = load_runs(args.runs / BENCHMARK)
@@ -72,6 +109,11 @@ def score(args: argparse.Namespace) -> int:
         f"{args.cheap} first, answer key decides": cascade(cheap, expensive, answer_key),
         f"{args.cheap} first, no check": cascade(cheap, expensive, no_check),
     }
+    for path in sorted((args.checks / BENCHMARK).glob("*.jsonl")):
+        verdicts = [verdict for verdict in load_verdicts(path) if verdict.model == args.cheap]
+        rows[f"{args.cheap} first, {path.stem} decides"] = cascade(
+            cheap, expensive, recorded_check(verdicts, accept_at=args.accept_at)
+        )
 
     for model, model_runs in ((args.cheap, cheap), (args.expensive, expensive)):
         aborted = sum(run.aborted for run in model_runs)
@@ -102,7 +144,26 @@ def main() -> int:
     score_parser.add_argument("--cheap", default="claude-haiku-5-5")
     score_parser.add_argument("--expensive", default="claude-opus-5-5")
     score_parser.add_argument("--runs", type=Path, default=Path("runs"))
+    score_parser.add_argument("--checks", type=Path, default=Path("checks"))
+    score_parser.add_argument(
+        "--accept-at",
+        type=int,
+        default=ACCEPT_AT,
+        help="a judge's work ships when its confidence, 0 to 100, reaches this",
+    )
     score_parser.set_defaults(run=score)
+
+    check_parser = commands.add_parser(
+        "check", help="have a judge model read every recorded attempt by one model"
+    )
+    check_parser.add_argument("--view", choices=VIEWS, required=True)
+    check_parser.add_argument("--judge", required=True, help="the model that reads the attempts")
+    check_parser.add_argument("--model", default="claude-haiku-5-5", help="whose attempts to read")
+    check_parser.add_argument("--runs", type=Path, default=Path("runs"))
+    check_parser.add_argument("--checks", type=Path, default=Path("checks"))
+    check_parser.add_argument("--limit", type=int, help="read at most this many attempts")
+    check_parser.add_argument("--max-concurrent", type=int, default=6)
+    check_parser.set_defaults(run=check)
 
     record_parser = commands.add_parser(
         "record",

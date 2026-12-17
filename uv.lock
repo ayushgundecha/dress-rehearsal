@@ -431,6 +431,7 @@ name = "dress-rehearsal"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "anthropic" },
     { name = "automation-bench" },
     { name = "pydantic" },
 ]
@@ -444,6 +445,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "anthropic" },
     { name = "automation-bench", git = "https://github.com/zapier/AutomationBench?rev=e1d85becb7390225abee492e154712c9a2566098" },
     { name = "pydantic", specifier = ">=2.12" },
 ]
