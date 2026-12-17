@@ -8,7 +8,14 @@ import subprocess
 import sys
 from pathlib import Path
 
-from rehearsal.automationbench import BENCHMARK, EXPORT_FILE, REQUEST_LOG_FILE, load_trial
+from rehearsal.automationbench import (
+    BENCHMARK,
+    EXPORT_FILE,
+    REQUEST_LOG_FILE,
+    load_runs,
+    load_trial,
+)
+from rehearsal.policy import answer_key, cascade, interval, no_check, single_model, summarize
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
 PUBLIC_DOMAINS = ("sales", "marketing", "operations", "support", "finance", "hr")
@@ -49,9 +56,47 @@ def record(args: argparse.Namespace) -> int:
     return 0
 
 
+def score(args: argparse.Namespace) -> int:
+    """Print what each way of serving the recorded tasks costs and delivers."""
+    runs = load_runs(args.runs / BENCHMARK)
+    cheap = [run for run in runs if run.model == args.cheap]
+    expensive = [run for run in runs if run.model == args.expensive]
+    rows = {
+        f"{args.expensive} does every task": single_model(expensive),
+        f"{args.cheap} first, answer key decides": cascade(cheap, expensive, answer_key),
+        f"{args.cheap} first, no check": cascade(cheap, expensive, no_check),
+    }
+
+    for model, model_runs in ((args.cheap, cheap), (args.expensive, expensive)):
+        aborted = sum(run.aborted for run in model_runs)
+        tasks = len({run.task for run in model_runs})
+        print(f"{model}: {len(model_runs)} runs of {tasks} tasks, {aborted} cut short and left out")
+    print()
+    width = max(len(name) for name in rows)
+    print(
+        f"{'':{width}}  {'$ per 1,000 tasks (95% interval)':>34}  {'correct':>7}"
+        f"  {'wrong work shipped':>18}  {'needless redos':>14}"
+    )
+    for name, per_task in rows.items():
+        outcome = summarize(per_task)
+        low, high = interval(per_task, lambda summary: summary.cost)
+        cost = f"{1000 * outcome.cost:,.2f} ({1000 * low:,.2f} to {1000 * high:,.2f})"
+        print(
+            f"{name:{width}}  {cost:>34}  {outcome.correct:>7.1%}"
+            f"  {outcome.shipped_errors:>18.1%}  {outcome.needless_redos:>14.1%}"
+        )
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="rehearsal", description=__doc__)
     commands = parser.add_subparsers(required=True)
+
+    score_parser = commands.add_parser("score", help="score the recorded AutomationBench runs")
+    score_parser.add_argument("--cheap", default="claude-haiku-5-5")
+    score_parser.add_argument("--expensive", default="claude-opus-5-5")
+    score_parser.add_argument("--runs", type=Path, default=Path("runs"))
+    score_parser.set_defaults(run=score)
 
     record_parser = commands.add_parser(
         "record",
