@@ -13,6 +13,8 @@ from rehearsal.policy import (
     cascade,
     interval,
     no_check,
+    route_on_history,
+    saving_interval,
     single_model,
     summarize,
 )
@@ -169,3 +171,54 @@ def test_interval_comes_from_resampling_tasks() -> None:
         0.5,
         0.5,
     )
+
+
+def test_routing_on_history_decides_each_trial_from_the_other_trials() -> None:
+    cheap = [
+        # Passed twice, then failed. Only the failing trial has a clean history behind it.
+        run(HAIKU, "flaky", passed=True, dollars=1, trial=1),
+        run(HAIKU, "flaky", passed=True, dollars=1, trial=2),
+        run(HAIKU, "flaky", passed=False, dollars=1, trial=3),
+        run(HAIKU, "steady", passed=True, dollars=2, trial=1),
+        run(HAIKU, "steady", passed=True, dollars=2, trial=2),
+        # One trial is no history at all, however well it went.
+        run(HAIKU, "new", passed=True, dollars=3),
+    ]
+    expensive = [
+        run(OPUS, "flaky", passed=True, dollars=10),
+        run(OPUS, "steady", passed=True, dollars=20),
+        run(OPUS, "new", passed=False, dollars=30),
+    ]
+
+    per_task = route_on_history(cheap, expensive)
+
+    # flaky: trials 1 and 2 each see a failure in the others, so Opus serves them for $10 and
+    # is right; trial 3 sees two passes, so Haiku serves it for $1 and is wrong.
+    assert astuple(per_task["flaky"]) == pytest.approx((21 / 3, 2 / 3, 1 / 3, 2 / 3, 2 / 3))
+    # steady: Haiku serves both trials, and Opus is never paid.
+    assert astuple(per_task["steady"]) == pytest.approx((2, 1, 0, 0, 0))
+    # new: Opus serves it without Haiku being run first, so the cost is Opus's alone.
+    assert astuple(per_task["new"]) == pytest.approx((30, 0, 0, 1, 1))
+
+
+def test_the_saving_interval_pairs_each_task_with_itself() -> None:
+    # Tasks cost very different amounts, but the policy is exactly $1 cheaper on every one.
+    baseline = {name: Outcome(cost=cost, correct=1) for name, cost in [("a", 5), ("b", 500)]}
+    policy = {name: Outcome(cost=outcome.cost - 1, correct=1) for name, outcome in baseline.items()}
+
+    low, high = saving_interval(policy, baseline)
+
+    # Resampling the two sides separately would give an interval hundreds of dollars wide.
+    assert (low, high) == pytest.approx((1, 1))
+
+
+def test_the_saving_interval_spans_zero_when_tasks_disagree_about_the_sign() -> None:
+    baseline = {name: Outcome(cost=10, correct=1) for name in "abcd"}
+    costs = {"a": 4, "b": 6, "c": 14, "d": 16}
+    policy = {name: Outcome(cost=cost, correct=1) for name, cost in costs.items()}
+
+    low, high = saving_interval(policy, baseline)
+
+    assert low < 0 < high
+    with pytest.raises(ValueError, match="different tasks"):
+        saving_interval({"a": policy["a"]}, baseline)

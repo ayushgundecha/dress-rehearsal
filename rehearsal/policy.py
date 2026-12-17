@@ -53,7 +53,7 @@ class Outcome:
     cost: float  # USD
     correct: float  # the delivered result was right
     shipped_errors: float = 0.0  # the cheap model's wrong work was accepted
-    needless_redos: float = 0.0  # the cheap model's right work was rejected
+    needless_redos: float = 0.0  # the expensive model did work the cheap one got right
     fallbacks: float = 0.0  # the expensive model did the task
 
     @property
@@ -87,6 +87,39 @@ def cascade(
     }
 
 
+def route_on_history(
+    cheap: Iterable[RunRecord], expensive: Iterable[RunRecord]
+) -> dict[str, Outcome]:
+    """Each task's outcome when the cheap model only gets tasks it passed on every other trial.
+
+    Nothing is checked while serving. Each trial is decided beforehand from the answer key on
+    the other trials, never its own, the way a team grades a sample of a task offline and
+    then moves that task to the cheap model. A task sent to the expensive model never
+    touches the cheap one. A task with no other trial has no evidence and is not moved.
+    """
+    attempts_by_task = _completed_by_task(cheap)
+    fallback_by_task = single_model(expensive)
+    if attempts_by_task.keys() != fallback_by_task.keys():
+        unmatched = sorted(attempts_by_task.keys() ^ fallback_by_task.keys())
+        raise ValueError(f"tasks without completed runs from both models: {unmatched}")
+
+    def served(run: RunRecord, attempts: list[RunRecord], fallback: Outcome) -> Outcome:
+        earlier = [other.passed for other in attempts if other.trial != run.trial]
+        if earlier and all(earlier):
+            return _attempt(run, Decision(accepted=True), fallback)
+        return Outcome(
+            cost=fallback.cost,
+            correct=fallback.correct,
+            needless_redos=float(run.passed),
+            fallbacks=1.0,
+        )
+
+    return {
+        task: _mean(served(run, attempts, fallback_by_task[task]) for run in attempts)
+        for task, attempts in attempts_by_task.items()
+    }
+
+
 def summarize(per_task: Mapping[str, Outcome]) -> Outcome:
     return _mean(per_task.values())
 
@@ -108,6 +141,28 @@ def interval(
     values = sorted(
         statistic(_mean(rng.choices(outcomes, k=len(outcomes)))) for _ in range(resamples)
     )
+    cut = int((1 - confidence) / 2 * resamples)
+    return values[cut], values[resamples - 1 - cut]
+
+
+def saving_interval(
+    per_task: Mapping[str, Outcome],
+    baseline: Mapping[str, Outcome],
+    *,
+    confidence: float = 0.95,
+    resamples: int = 10_000,
+    seed: int = 0,
+) -> tuple[float, float]:
+    """A bootstrap interval for how much less a policy costs per task than `baseline`.
+
+    Each resample draws the same tasks for both, because an expensive task is expensive
+    under every policy and that shared spread says nothing about the difference.
+    """
+    if per_task.keys() != baseline.keys():
+        raise ValueError("the policy and the baseline cover different tasks")
+    rng = random.Random(seed)
+    savings = [baseline[task].cost - outcome.cost for task, outcome in per_task.items()]
+    values = sorted(fmean(rng.choices(savings, k=len(savings))) for _ in range(resamples))
     cut = int((1 - confidence) / 2 * resamples)
     return values[cut], values[resamples - 1 - cut]
 

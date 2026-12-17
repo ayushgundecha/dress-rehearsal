@@ -27,7 +27,15 @@ from rehearsal.judge import (
     load_verdicts,
     recorded_check,
 )
-from rehearsal.policy import answer_key, cascade, interval, no_check, single_model, summarize
+from rehearsal.policy import (
+    answer_key,
+    cascade,
+    no_check,
+    route_on_history,
+    saving_interval,
+    single_model,
+    summarize,
+)
 from rehearsal.prices import request_cost
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
@@ -109,6 +117,9 @@ def score(args: argparse.Namespace) -> int:
         f"{args.cheap} first, answer key decides": cascade(cheap, expensive, answer_key),
         f"{args.cheap} first, no check": cascade(cheap, expensive, no_check),
     }
+    rows[f"{args.cheap} only on tasks it passed in every other trial"] = route_on_history(
+        cheap, expensive
+    )
     for path in sorted((args.checks / BENCHMARK).glob("*.jsonl")):
         verdicts = [verdict for verdict in load_verdicts(path) if verdict.model == args.cheap]
         rows[f"{args.cheap} first, {path.stem} decides"] = cascade(
@@ -120,17 +131,20 @@ def score(args: argparse.Namespace) -> int:
         tasks = len({run.task for run in model_runs})
         print(f"{model}: {len(model_runs)} runs of {tasks} tasks, {aborted} cut short and left out")
     print()
+    baseline = single_model(expensive)
     width = max(len(name) for name in rows)
+    saved_heading = f"saved vs {args.expensive} (95% interval)"
     print(
-        f"{'':{width}}  {'$ per 1,000 tasks (95% interval)':>34}  {'correct':>7}"
-        f"  {'wrong work shipped':>18}  {'needless redos':>14}"
+        f"{'':{width}}  {'$ per 1,000 tasks':>17}  {saved_heading:>44}"
+        f"  {'correct':>7}  {'wrong work shipped':>18}  {'needless redos':>14}"
     )
     for name, per_task in rows.items():
         outcome = summarize(per_task)
-        low, high = interval(per_task, lambda summary: summary.cost)
-        cost = f"{1000 * outcome.cost:,.2f} ({1000 * low:,.2f} to {1000 * high:,.2f})"
+        low, high = saving_interval(per_task, baseline)
+        saved = 1000 * (summarize(baseline).cost - outcome.cost)
+        saving = f"{saved:,.0f} ({1000 * low:,.0f} to {1000 * high:,.0f})"
         print(
-            f"{name:{width}}  {cost:>34}  {outcome.correct:>7.1%}"
+            f"{name:{width}}  {1000 * outcome.cost:>17,.0f}  {saving:>44}  {outcome.correct:>7.1%}"
             f"  {outcome.shipped_errors:>18.1%}  {outcome.needless_redos:>14.1%}"
         )
     return 0
