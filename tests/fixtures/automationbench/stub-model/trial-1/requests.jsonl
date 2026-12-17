@@ -1,0 +1,1 @@
+{"task": "hr.learning_compliance_report", "request_index": 1, "ts": 1797515507.7219527, "latency_s": 0.068, "response_id": "chatcmpl-stub", "effort": null, "model": "stub-model", "input_tokens": 1000, "cached_tokens": 0, "cache_write_tokens": 0, "output_tokens": 5, "reasoning_tokens": 0, "tool_calls": 0}

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dress-rehearsal"
+version = "0.1.0"
+description = "Measures what a cheap-model-first fallback saves when nothing hands you the answer key."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13,<3.14"
+# The benchmark harness is pinned below to the commit this project was built against.
+dependencies = ["automation-bench", "pydantic>=2.12"]
+
+[project.scripts]
+rehearsal = "rehearsal.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.18", "pytest>=9.0", "ruff>=0.14"]
+
+[tool.uv]
+# AutomationBench declares loose lower bounds. These are the versions in its own uv.lock at
+# the pinned commit, so runs here use the harness as Zapier tested it.
+constraint-dependencies = [
+    "verifiers==0.2.1",
+    "anthropic==0.83.0",
+    "openai==2.53.0",
+    "datasets==4.4.2",
+]
+
+[tool.uv.sources]
+automation-bench = { git = "https://github.com/zapier/AutomationBench", rev = "e1d85becb7390225abee492e154712c9a2566098" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["rehearsal"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+files = ["rehearsal", "tests"]
+
+[[tool.mypy.overrides]]
+# The benchmark harness ships without type information.
+module = "automationbench.*"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
