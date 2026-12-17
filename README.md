@@ -31,6 +31,8 @@ No reviewer at any bar from 0 to 100 is both cheaper than Opus alone and as accu
 best one, Opus reading the whole session, ranks a right attempt above a wrong one 77% of
 the time and costs $103 per 1,000 attempts just to run.
 
+![Five reviewers at every bar: wrong work shipped against money saved](docs/conductors.jpg)
+
 **Deciding beforehand does, modestly.** Grade a few run-throughs of each task first, and
 give Haiku only the tasks it passed every time. Nothing is checked while serving.
 
@@ -46,6 +48,8 @@ give Haiku only the tasks it passed every time. Nothing is checked while serving
 Three rehearsals save about what the best reviewer saves ($51 against $59) and ship a
 ninth of the wrong work (2.5% against 21.1%). The saving is small: 12% of the Opus bill,
 and under half of what an answer key would allow.
+
+![The rehearsal sheet: ten takes of each task and what the gate decides](docs/rehearsals.jpg)
 
 ## What this does not show
 
