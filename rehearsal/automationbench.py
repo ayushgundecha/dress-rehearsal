@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 from collections import defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -63,12 +64,48 @@ def load_trial(trial_dir: Path) -> list[RunRecord]:
 
 
 def load_runs(root: Path) -> list[RunRecord]:
-    """Read every recorded trial under `root`, in a stable order."""
-    return [
-        record
-        for trial_dir in sorted(root.glob(f"*/{_TRIAL_PREFIX}*"))
-        for record in load_trial(trial_dir)
-    ]
+    """Read every recorded trial under `root`, in a stable order.
+
+    A trial is recorded once the harness has written its export, so a trial that is still
+    running is left out.
+    """
+    exports = root.glob(f"*/{_TRIAL_PREFIX}*/{EXPORT_FILE}")
+    trial_dirs = sorted(
+        (export.parent for export in exports),
+        key=lambda trial_dir: (trial_dir.parent.name, int(trial_dir.name.split("-")[-1])),
+    )
+    return [record for trial_dir in trial_dirs for record in load_trial(trial_dir)]
+
+
+@dataclass(frozen=True)
+class AnswerKey:
+    """What the benchmark's hidden assertions said about one attempt.
+
+    Kept apart from `RunRecord` so that nothing which reads an attempt as evidence can
+    reach it by accident.
+    """
+
+    scored: int
+    passed: int
+    # The scored assertions that failed, as the harness exported them.
+    failed: tuple[dict[str, Any], ...]
+
+
+def load_answer_keys(trial_dir: Path) -> dict[str, AnswerKey]:
+    """Each task's answer-key detail for one trial."""
+    export = json.loads((trial_dir / EXPORT_FILE).read_text())
+    return {
+        task["name"]: AnswerKey(
+            scored=task["assertions_total"],
+            passed=task["assertions_passed"],
+            failed=tuple(
+                assertion
+                for assertion in task["assertion_results"]
+                if not assertion["passed"] and not assertion.get("excluded")
+            ),
+        )
+        for task in export["tasks"]
+    }
 
 
 def _requests_by_task(request_log: Path) -> dict[str, tuple[Usage, ...]]:

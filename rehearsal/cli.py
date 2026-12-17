@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import subprocess
 import sys
@@ -15,28 +16,23 @@ from rehearsal.automationbench import (
     BENCHMARK,
     EXPORT_FILE,
     REQUEST_LOG_FILE,
+    load_answer_keys,
     load_runs,
     load_trial,
 )
 from rehearsal.judge import (
     VIEWS,
+    Verdict,
     append_verdict,
     ask_anthropic,
     check_name,
     judge,
     load_verdicts,
-    recorded_check,
-)
-from rehearsal.policy import (
-    answer_key,
-    cascade,
-    no_check,
-    route_on_history,
-    saving_interval,
-    single_model,
-    summarize,
 )
 from rehearsal.prices import request_cost
+from rehearsal.records import RunRecord
+from rehearsal.report import Row, comparison, judged_attempts, rehearsal_curve
+from rehearsal.site import site_data
 
 # The scored AutomationBench domains. `simple` is a 200-task warm-up set outside the score.
 PUBLIC_DOMAINS = ("sales", "marketing", "operations", "support", "finance", "hr")
@@ -107,46 +103,91 @@ def check(args: argparse.Namespace) -> int:
     return 0
 
 
-def score(args: argparse.Namespace) -> int:
-    """Print what each way of serving the recorded tasks costs and delivers."""
+LABELS = {
+    "expensive-only": "{expensive} does every task",
+    "answer-key": "{cheap} first, answer key decides",
+    "no-check": "{cheap} first, no check",
+    "history": "{cheap} only on tasks it passed in every other trial",
+}
+
+
+def _recordings(
+    args: argparse.Namespace,
+) -> tuple[list[RunRecord], list[RunRecord], dict[str, list[Verdict]]]:
     runs = load_runs(args.runs / BENCHMARK)
     cheap = [run for run in runs if run.model == args.cheap]
     expensive = [run for run in runs if run.model == args.expensive]
-    rows = {
-        f"{args.expensive} does every task": single_model(expensive),
-        f"{args.cheap} first, answer key decides": cascade(cheap, expensive, answer_key),
-        f"{args.cheap} first, no check": cascade(cheap, expensive, no_check),
+    verdicts = {
+        path.stem: [verdict for verdict in load_verdicts(path) if verdict.model == args.cheap]
+        for path in sorted((args.checks / BENCHMARK).glob("*.jsonl"))
     }
-    rows[f"{args.cheap} only on tasks it passed in every other trial"] = route_on_history(
-        cheap, expensive
-    )
-    for path in sorted((args.checks / BENCHMARK).glob("*.jsonl")):
-        verdicts = [verdict for verdict in load_verdicts(path) if verdict.model == args.cheap]
-        rows[f"{args.cheap} first, {path.stem} decides"] = cascade(
-            cheap, expensive, recorded_check(verdicts, accept_at=args.accept_at)
-        )
+    return cheap, expensive, verdicts
 
+
+def score(args: argparse.Namespace) -> int:
+    """Print what each way of serving the recorded tasks costs and delivers."""
+    cheap, expensive, verdicts = _recordings(args)
     for model, model_runs in ((args.cheap, cheap), (args.expensive, expensive)):
         aborted = sum(run.aborted for run in model_runs)
         tasks = len({run.task for run in model_runs})
         print(f"{model}: {len(model_runs)} runs of {tasks} tasks, {aborted} cut short and left out")
-    print()
-    baseline = single_model(expensive)
+
+    attempts = judged_attempts(cheap, verdicts)
+    print(f"\nEvery way of serving, on the {len(attempts)} {args.cheap} attempts every check read")
+    rows = {
+        LABELS.get(row.key, f"{{cheap}} first, {row.key} decides").format(
+            cheap=args.cheap, expensive=args.expensive
+        ): row
+        for row in comparison(cheap, expensive, verdicts, accept_at=args.accept_at)
+    }
+    _print_rows(rows, args.expensive)
+
+    curve = rehearsal_curve(cheap, expensive)
+    print(f"\n{args.cheap} only on tasks it passed in rehearsal, on all {len(cheap)} attempts")
+    _print_rows(
+        {f"{asked} clean rehearsal{'s' if asked > 1 else ''}": row for asked, row in curve.items()},
+        args.expensive,
+    )
+    return 0
+
+
+def _print_rows(rows: dict[str, Row], expensive: str) -> None:
     width = max(len(name) for name in rows)
-    saved_heading = f"saved vs {args.expensive} (95% interval)"
+    saved_heading = f"saved vs {expensive} (95% interval)"
     print(
         f"{'':{width}}  {'$ per 1,000 tasks':>17}  {saved_heading:>44}"
         f"  {'correct':>7}  {'wrong work shipped':>18}  {'needless redos':>14}"
     )
-    for name, per_task in rows.items():
-        outcome = summarize(per_task)
-        low, high = saving_interval(per_task, baseline)
-        saved = 1000 * (summarize(baseline).cost - outcome.cost)
-        saving = f"{saved:,.0f} ({1000 * low:,.0f} to {1000 * high:,.0f})"
-        print(
-            f"{name:{width}}  {1000 * outcome.cost:>17,.0f}  {saving:>44}  {outcome.correct:>7.1%}"
-            f"  {outcome.shipped_errors:>18.1%}  {outcome.needless_redos:>14.1%}"
+    for name, row in rows.items():
+        saving = (
+            f"{1000 * row.saved:,.0f} ({1000 * row.saved_low:,.0f} to {1000 * row.saved_high:,.0f})"
         )
+        print(
+            f"{name:{width}}  {1000 * row.outcome.cost:>17,.0f}  {saving:>44}"
+            f"  {row.outcome.correct:>7.1%}  {row.outcome.shipped_errors:>18.1%}"
+            f"  {row.outcome.needless_redos:>14.1%}"
+        )
+
+
+def export(args: argparse.Namespace) -> int:
+    """Write the numbers and replays the site shows, computed from the recordings."""
+    cheap, expensive, verdicts = _recordings(args)
+    scenes = [
+        (task, int(trial)) for task, _, trial in (scene.rpartition(":") for scene in args.scene)
+    ]
+    data = site_data(
+        cheap,
+        expensive,
+        verdicts,
+        answer_keys=lambda run: load_answer_keys(
+            args.runs / BENCHMARK / run.model / f"trial-{run.trial}"
+        )[run.task],
+        scenes=scenes,
+        accept_at=args.accept_at,
+    )
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    print(f"wrote {args.out}: {len(data['comparison'])} rows, {len(data['scenes'])} scenes")
     return 0
 
 
@@ -166,6 +207,18 @@ def main() -> int:
         help="a judge's work ships when its confidence, 0 to 100, reaches this",
     )
     score_parser.set_defaults(run=score)
+
+    export_parser = commands.add_parser("export", help="write the data the site shows")
+    export_parser.add_argument("--out", type=Path, required=True)
+    export_parser.add_argument(
+        "--scene", action="append", default=[], help="an attempt to replay, as <task>:<trial>"
+    )
+    export_parser.add_argument("--cheap", default="claude-haiku-5-5")
+    export_parser.add_argument("--expensive", default="claude-opus-5-5")
+    export_parser.add_argument("--runs", type=Path, default=Path("runs"))
+    export_parser.add_argument("--checks", type=Path, default=Path("checks"))
+    export_parser.add_argument("--accept-at", type=int, default=ACCEPT_AT)
+    export_parser.set_defaults(run=export)
 
     check_parser = commands.add_parser(
         "check", help="have a judge model read every recorded attempt by one model"

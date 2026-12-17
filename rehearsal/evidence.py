@@ -87,6 +87,11 @@ def final_message(messages: Sequence[Message]) -> str:
     return _text(last) if last["role"] == "assistant" else ""
 
 
+def readable_body(call: ToolCall) -> Any:
+    """A write's request body with base64 email text decoded."""
+    return _decoded(call.arguments.get("body"))
+
+
 def render_draft(messages: Sequence[Message]) -> str:
     writes = staged_writes(messages)
     if not writes:

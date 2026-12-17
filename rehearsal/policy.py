@@ -88,14 +88,20 @@ def cascade(
 
 
 def route_on_history(
-    cheap: Iterable[RunRecord], expensive: Iterable[RunRecord]
+    cheap: Iterable[RunRecord],
+    expensive: Iterable[RunRecord],
+    *,
+    rehearsals: int | None = None,
 ) -> dict[str, Outcome]:
-    """Each task's outcome when the cheap model only gets tasks it passed on every other trial.
+    """Each task's outcome when the cheap model only gets tasks it passed in rehearsal.
 
     Nothing is checked while serving. Each trial is decided beforehand from the answer key on
-    the other trials, never its own, the way a team grades a sample of a task offline and
-    then moves that task to the cheap model. A task sent to the expensive model never
-    touches the cheap one. A task with no other trial has no evidence and is not moved.
+    `rehearsals` of the task's other trials, never its own, the way a team grades a sample of
+    a task offline and then moves that task to the cheap model. The outcome is averaged over
+    every way of choosing those rehearsals. By default every other trial is a rehearsal.
+
+    A task sent to the expensive model never touches the cheap one. A task with no other
+    trial has no evidence and is not moved.
     """
     attempts_by_task = _completed_by_task(cheap)
     fallback_by_task = single_model(expensive)
@@ -104,15 +110,21 @@ def route_on_history(
         raise ValueError(f"tasks without completed runs from both models: {unmatched}")
 
     def served(run: RunRecord, attempts: list[RunRecord], fallback: Outcome) -> Outcome:
-        earlier = [other.passed for other in attempts if other.trial != run.trial]
-        if earlier and all(earlier):
-            return _attempt(run, Decision(accepted=True), fallback)
-        return Outcome(
+        others = [other.passed for other in attempts if other.trial != run.trial]
+        asked = len(others) if rehearsals is None else rehearsals
+        if asked > len(others):
+            raise ValueError(
+                f"{run.task} has {len(others)} other trials, fewer than {asked} rehearsals"
+            )
+        # The chance that every rehearsal drawn from the other trials is one that passed.
+        moved = math.comb(sum(others), asked) / math.comb(len(others), asked) if asked else 0.0
+        kept = Outcome(
             cost=fallback.cost,
             correct=fallback.correct,
             needless_redos=float(run.passed),
             fallbacks=1.0,
         )
+        return _blend(moved, _attempt(run, Decision(accepted=True), fallback), kept)
 
     return {
         task: _mean(served(run, attempts, fallback_by_task[task]) for run in attempts)
@@ -186,6 +198,17 @@ def _completed_by_task(runs: Iterable[RunRecord]) -> dict[str, list[RunRecord]]:
         if not run.aborted:
             by_task[run.task].append(run)
     return dict(by_task)
+
+
+def _blend(share: float, first: Outcome, second: Outcome) -> Outcome:
+    """The average outcome when `share` of the time `first` happens and otherwise `second`."""
+    return Outcome(
+        **{
+            field.name: share * getattr(first, field.name)
+            + (1 - share) * getattr(second, field.name)
+            for field in fields(Outcome)
+        }
+    )
 
 
 def _mean(outcomes: Iterable[Outcome]) -> Outcome:

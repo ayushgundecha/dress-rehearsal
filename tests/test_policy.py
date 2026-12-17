@@ -201,6 +201,25 @@ def test_routing_on_history_decides_each_trial_from_the_other_trials() -> None:
     assert astuple(per_task["new"]) == pytest.approx((30, 0, 0, 1, 1))
 
 
+def test_routing_on_fewer_rehearsals_averages_over_which_ones_were_drawn() -> None:
+    cheap = [
+        run(HAIKU, "flaky", passed=True, dollars=1, trial=1),
+        run(HAIKU, "flaky", passed=True, dollars=1, trial=2),
+        run(HAIKU, "flaky", passed=False, dollars=1, trial=3),
+    ]
+    expensive = [run(OPUS, "flaky", passed=True, dollars=10)]
+
+    per_task = route_on_history(cheap, expensive, rehearsals=1)
+
+    # Trials 1 and 2 each have one pass and one fail among the others, so one rehearsal
+    # moves the task half the time: cost 0.5 * $1 + 0.5 * $10 = $5.50, always right, and
+    # Opus needlessly does it half the time. Trial 3 has two passes behind it, so Haiku
+    # always serves it for $1 and is wrong.
+    assert astuple(per_task["flaky"]) == pytest.approx((12 / 3, 2 / 3, 1 / 3, 1 / 3, 1 / 3))
+    with pytest.raises(ValueError, match="fewer than 3 rehearsals"):
+        route_on_history(cheap, expensive, rehearsals=3)
+
+
 def test_the_saving_interval_pairs_each_task_with_itself() -> None:
     # Tasks cost very different amounts, but the policy is exactly $1 cheaper on every one.
     baseline = {name: Outcome(cost=cost, correct=1) for name, cost in [("a", 5), ("b", 500)]}
