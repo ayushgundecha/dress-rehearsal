@@ -63,12 +63,9 @@ def verdict(confidence: int, usage: Usage, **identity: Any) -> Verdict:
     return Verdict(
         **(fields | identity),
         view="draft",
-        confidence=confidence,
-        problems=(),
-        parsed=True,
+        reply=json.dumps({"confidence": confidence, "problems": []}),
         usage=usage,
         prompt_sha256="",
-        reply="",
     )
 
 
@@ -140,6 +137,10 @@ def test_no_view_shows_a_judge_the_answer_key(tmp_path: Path) -> None:
             (0, ("wrong amount", "no email")),
         ),
         ('{"confidence": 100}', (100, ())),
+        (
+            'Looks right.\n\n```json\n{"confidence": 70, "problems": ["no cc"]}\n```',
+            (70, ("no cc",)),
+        ),
         # The verdict is the last line, so an earlier quoted one does not count.
         ('{"confidence": 90, "problems": []}\nOn reflection I am not sure.', None),
         ('{"confidence": 101, "problems": []}', None),

@@ -29,8 +29,6 @@ _FETCH_TOOL = "api_fetch"
 # Its tool for looking up API documentation. The results say nothing about the company's data.
 _DOCS_TOOL = "api_search"
 _READ_METHODS = frozenset({"GET", "HEAD", "OPTIONS"})
-# A tool result longer than this is cut in the transcript view; search results run to pages.
-_TRANSCRIPT_RESULT_LIMIT = 6_000
 # A service's reply to a write mostly echoes the write back.
 _DRAFT_RESULT_LIMIT = 300
 
@@ -116,7 +114,7 @@ def render_transcript(messages: Sequence[Message]) -> str:
             if call["name"] == _DOCS_TOOL:
                 result = "[API documentation, left out]"
             else:
-                result = _cut(results.get(call["id"], ""), _TRANSCRIPT_RESULT_LIMIT)
+                result = results.get(call["id"], "")
             parts.append(f"Agent called {call['name']}\n{arguments}\nResult: {result}")
     return "\n\n".join(parts)
 

@@ -70,7 +70,7 @@ Give your reasoning in a few sentences. Then end with one line of JSON and nothi
 
 
 class Verdict(BaseModel):
-    """One judge's recorded reading of one attempt."""
+    """One judge's recorded reply about one attempt, and what the request cost in tokens."""
 
     model_config = ConfigDict(frozen=True)
 
@@ -79,14 +79,27 @@ class Verdict(BaseModel):
     trial: int
     view: View
     judge: str
-    # The judge's stated chance, 0 to 100, that the work is completely right.
-    confidence: int
-    problems: tuple[str, ...]
-    # False when the reply had no readable verdict, which is recorded as confidence 0.
-    parsed: bool
+    reply: str
     usage: Usage
     prompt_sha256: str
-    reply: str
+
+    @property
+    def parsed(self) -> bool:
+        return parse_reply(self.reply) is not None
+
+    @property
+    def confidence(self) -> int:
+        """The judge's stated chance, 0 to 100, that the work is completely right.
+
+        A reply without a readable verdict counts as 0, so the attempt is redone.
+        """
+        reading = parse_reply(self.reply)
+        return reading[0] if reading else 0
+
+    @property
+    def problems(self) -> tuple[str, ...]:
+        reading = parse_reply(self.reply)
+        return reading[1] if reading else ()
 
 
 @dataclass(frozen=True)
@@ -144,8 +157,11 @@ def user_prompt(view: View, messages: Sequence[Message]) -> str:
 
 
 def parse_reply(reply: str) -> tuple[int, tuple[str, ...]] | None:
-    """The confidence and problems on the reply's last line, or None if they are not there."""
-    lines = reply.strip().splitlines()
+    """The confidence and problems on the reply's last line, or None if they are not there.
+
+    Some models put the line in a code fence, so fence lines are not counted as lines.
+    """
+    lines = [line for line in reply.strip().splitlines() if not line.startswith("```")]
     if not lines:
         return None
     try:
@@ -163,23 +179,18 @@ def parse_reply(reply: str) -> tuple[int, tuple[str, ...]] | None:
 
 
 def judge(ask: Ask, run: RunRecord, view: View, judge_model: str) -> Verdict:
-    """Have `judge_model` read one attempt. A reply without a readable verdict rejects it."""
+    """Have `judge_model` read one attempt."""
     system, user = system_prompt(view), user_prompt(view, run.messages)
     reply = ask(judge_model, system, user)
-    parsed = parse_reply(reply.text)
-    confidence, problems = parsed if parsed is not None else (0, ())
     return Verdict(
         task=run.task,
         model=run.model,
         trial=run.trial,
         view=view,
         judge=judge_model,
-        confidence=confidence,
-        problems=problems,
-        parsed=parsed is not None,
+        reply=reply.text,
         usage=reply.usage,
         prompt_sha256=hashlib.sha256(f"{system}\n\n{user}".encode()).hexdigest(),
-        reply=reply.text,
     )
 
 
