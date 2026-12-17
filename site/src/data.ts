@@ -64,6 +64,29 @@ export interface Scene {
   principal: { model: string; runs: number; passed: number; meanCost: number };
 }
 
+export interface SweepPoint {
+  acceptAt: number;
+  cost: number;
+  saved: number;
+  correct: number;
+  shippedErrors: number;
+  needlessRedos: number;
+  fallbacks: number;
+}
+
+export interface Check {
+  check: string;
+  view: View;
+  judge: string;
+  /** The chance it is more confident in a right attempt than in a wrong one. */
+  rankingSkill: number;
+  /** USD per attempt read. */
+  readCost: number;
+  /** Replies with no readable verdict, which count as a stop. */
+  unreadable: number;
+  sweep: SweepPoint[];
+}
+
 export interface Recordings {
   cheap: ModelRuns;
   expensive: ModelRuns;
@@ -73,7 +96,9 @@ export interface Recordings {
   /** The answer key deciding on every recorded attempt. */
   ceiling: Row;
   rehearsalCurve: (Row & { rehearsals: number })[];
-  tasks: { task: string; cheap: boolean[]; expensive: boolean[] }[];
+  checks: Check[];
+  /** `handed[k - 1]` is how often the task's takes go to the cheap model at k rehearsals. */
+  tasks: { task: string; cheap: boolean[]; expensive: boolean[]; handed: number[] }[];
   scenes: Scene[];
 }
 

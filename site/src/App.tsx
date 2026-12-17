@@ -1,5 +1,9 @@
 import { LEAD_CHECK, recordings, row } from "./data";
 import { percent, perThousand } from "./format";
+import { AUTHOR_SITE, ORCHESTRA_POST, REPOSITORY } from "./links";
+import { Backstage } from "./sections/Backstage";
+import { Conductors } from "./sections/Conductors";
+import { Rehearsals } from "./sections/Rehearsals";
 import { Stage } from "./stage/Stage";
 
 function Hero() {
@@ -39,23 +43,33 @@ function Hero() {
 
   return (
     <header className="hero">
-      <nav className="masthead">
+      <nav className="masthead" aria-label="Sections">
         <span className="wordmark">Dress Rehearsal</span>
-        <span className="byline">Ayush Gundecha, December 2026</span>
+        <span className="nav-links">
+          <a href="#stage">Stage</a>
+          <a href="#conductors">Conductors</a>
+          <a href="#rehearsals">Rehearsals</a>
+          <a href="#backstage">Backstage</a>
+          <a href={REPOSITORY}>GitHub</a>
+        </span>
       </nav>
       <h1>
         The understudy costs {Math.round(opus.cost / unchecked.cost)}× less.{" "}
         <em>Who decides when it goes on?</em>
       </h1>
       <p className="standfirst">
-        Orchestra’s post on shortlisting models prices a cheap model with Opus redoing its
-        failures, and notes that a fallback only works when you can tell. That line stayed with
-        me, so I spent the holidays measuring what telling costs: Haiku 5.5 and Opus 5.5 on
-        Zapier’s AutomationBench, {runs} recorded runs, every number recomputable from the files.
+        Orchestra’s <a href={ORCHESTRA_POST}>post on shortlisting models</a> prices a cheap model
+        with Opus redoing its failures, and adds in a footnote that “a fallback only works when
+        you can tell.” That line stayed with me, so I measured what telling costs: Haiku 5.5 and
+        Opus 5.5 on Zapier’s AutomationBench, {runs} recorded runs, every number recomputable
+        from the files.
       </p>
       <dl className="figures">
         {figures.map((figure) => (
-          <div key={figure.caption} className={figure.highlight ? "figure-cell highlight" : "figure-cell"}>
+          <div
+            key={figure.caption}
+            className={figure.highlight ? "figure-cell highlight" : "figure-cell"}
+          >
             <dt>{figure.value}</dt>
             <dd>{figure.caption}</dd>
           </div>
@@ -71,10 +85,17 @@ export function App() {
       <Hero />
       <main>
         <Stage />
+        <Conductors />
+        <Rehearsals />
+        <Backstage />
       </main>
       <footer className="colophon">
-        Nothing on this page calls a model. Every number is computed from recorded runs by one
-        command in the repository.
+        <span>
+          Built by <a href={AUTHOR_SITE}>Ayush Gundecha</a>, December 2026. Corrections welcome.
+        </span>
+        <span>
+          <a href={REPOSITORY}>Code and recordings</a>
+        </span>
       </footer>
     </div>
   );

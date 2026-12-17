@@ -93,6 +93,31 @@ def rehearsal_curve(cheap: Sequence[RunRecord], expensive: Sequence[RunRecord]) 
     }
 
 
+def ranking_skill(attempts: Sequence[RunRecord], verdicts: Sequence[Verdict]) -> float:
+    """The chance a judge is more confident in a right attempt than in a wrong one.
+
+    Every right attempt is compared with every wrong one, and a tie counts as half. A judge
+    that cannot tell them apart scores 0.5.
+    """
+    confidence = {(verdict.task, verdict.trial): verdict.confidence for verdict in verdicts}
+    right = [confidence[run.task, run.trial] for run in attempts if run.passed]
+    wrong = [confidence[run.task, run.trial] for run in attempts if not run.passed]
+    wins = sum((good > bad) + 0.5 * (good == bad) for good in right for bad in wrong)
+    return wins / (len(right) * len(wrong))
+
+
+def sweep(
+    attempts: Sequence[RunRecord], expensive: Sequence[RunRecord], verdicts: Sequence[Verdict]
+) -> dict[int, Outcome]:
+    """What one judge delivers at every bar from 0, where everything ships, to 100."""
+    return {
+        accept_at: summarize(
+            cascade(attempts, expensive, recorded_check(verdicts, accept_at=accept_at))
+        )
+        for accept_at in range(101)
+    }
+
+
 def ceiling(cheap: Sequence[RunRecord], expensive: Sequence[RunRecord]) -> Row:
     """The answer key deciding on every recorded attempt: the most any gate could save."""
     return _row("answer-key", cascade(cheap, expensive, answer_key), single_model(expensive))

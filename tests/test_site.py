@@ -115,4 +115,16 @@ def test_a_scene_carries_its_own_attempt_verdicts_answer_key_and_redo_price() ->
     assert (gate["cost"], gate["saved"], gate["shippedErrors"]) == pytest.approx((10.5, 9.5, 0.5))
     # With the answer key, trial 2 ships for $1 and trial 1 is redone for $1 + $20.
     assert data["ceiling"]["cost"] == pytest.approx(11.0)
-    assert data["tasks"] == [{"task": "a", "cheap": [False, True], "expensive": [True, False]}]
+    # With one rehearsal, only the take with a pass behind it goes to Haiku: half of them.
+    assert data["tasks"] == [
+        {"task": "a", "cheap": [False, True], "expensive": [True, False], "handed": [0.5]}
+    ]
+    # The judge gave the wrong take 50 and the right take 49, so it ranks them backwards.
+    [check] = data["checks"]
+    assert (check["check"], check["rankingSkill"], check["unreadable"]) == ("lead", 0.0, 0)
+    assert check["readCost"] == pytest.approx(0.05)
+    by_bar = {point["acceptAt"]: point for point in check["sweep"]}
+    assert sorted(by_bar) == list(range(101))
+    # At a bar of 50 only the wrong take ships; at 49 both do; at 51 neither does.
+    assert [by_bar[bar]["shippedErrors"] for bar in (49, 50, 51)] == [0.5, 0.5, 0.0]
+    assert [by_bar[bar]["fallbacks"] for bar in (49, 50, 51)] == [0.0, 0.5, 1.0]

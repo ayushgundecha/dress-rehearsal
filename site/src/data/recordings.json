@@ -226,6 +226,4603 @@
    "rehearsals": 9
   }
  ],
+ "checks": [
+  {
+   "check": "draft-read-by-claude-haiku-5-5",
+   "view": "draft",
+   "judge": "claude-haiku-5-5",
+   "rankingSkill": 0.5977953646127756,
+   "readCost": 0.0009805133333333333,
+   "unreadable": 0,
+   "sweep": [
+    {
+     "acceptAt": 0,
+     "saved": 0.4079687971666667,
+     "cost": 0.017982876166666665,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 1,
+     "saved": 0.4079687971666667,
+     "cost": 0.017982876166666665,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 2,
+     "saved": 0.4079687971666667,
+     "cost": 0.017982876166666665,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 3,
+     "saved": 0.39985181864814817,
+     "cost": 0.026099854685185185,
+     "correct": 0.337037037037037,
+     "shippedErrors": 0.6555555555555556,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.02222222222222222
+    },
+    {
+     "acceptAt": 4,
+     "saved": 0.35200557050000003,
+     "cost": 0.07394610283333332,
+     "correct": 0.4074074074074074,
+     "shippedErrors": 0.5777777777777777,
+     "needlessRedos": 0.01111111111111111,
+     "fallbacks": 0.1111111111111111
+    },
+    {
+     "acceptAt": 5,
+     "saved": 0.2970622571666667,
+     "cost": 0.12888941616666666,
+     "correct": 0.4925925925925926,
+     "shippedErrors": 0.4888888888888889,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.23333333333333334
+    },
+    {
+     "acceptAt": 6,
+     "saved": 0.28282048531481485,
+     "cost": 0.1431311880185185,
+     "correct": 0.5333333333333333,
+     "shippedErrors": 0.4444444444444444,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.2777777777777778
+    },
+    {
+     "acceptAt": 7,
+     "saved": 0.2688331216111111,
+     "cost": 0.15711855172222222,
+     "correct": 0.5444444444444444,
+     "shippedErrors": 0.4222222222222222,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.31111111111111106
+    },
+    {
+     "acceptAt": 8,
+     "saved": 0.2688331216111111,
+     "cost": 0.15711855172222222,
+     "correct": 0.5444444444444444,
+     "shippedErrors": 0.4222222222222222,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.31111111111111106
+    },
+    {
+     "acceptAt": 9,
+     "saved": 0.23660895124074074,
+     "cost": 0.1893427220925926,
+     "correct": 0.5777777777777777,
+     "shippedErrors": 0.3777777777777778,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.3777777777777778
+    },
+    {
+     "acceptAt": 10,
+     "saved": 0.23660895124074074,
+     "cost": 0.1893427220925926,
+     "correct": 0.5777777777777777,
+     "shippedErrors": 0.3777777777777778,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.3777777777777778
+    },
+    {
+     "acceptAt": 11,
+     "saved": 0.21930762383333335,
+     "cost": 0.20664404949999998,
+     "correct": 0.5851851851851851,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.4222222222222222
+    },
+    {
+     "acceptAt": 12,
+     "saved": 0.21930762383333335,
+     "cost": 0.20664404949999998,
+     "correct": 0.5851851851851851,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.4222222222222222
+    },
+    {
+     "acceptAt": 13,
+     "saved": 0.17080638901851852,
+     "cost": 0.2551452843148148,
+     "correct": 0.6592592592592593,
+     "shippedErrors": 0.2777777777777778,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 14,
+     "saved": 0.17080638901851852,
+     "cost": 0.2551452843148148,
+     "correct": 0.6592592592592593,
+     "shippedErrors": 0.2777777777777778,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 15,
+     "saved": 0.17080638901851852,
+     "cost": 0.2551452843148148,
+     "correct": 0.6592592592592593,
+     "shippedErrors": 0.2777777777777778,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 16,
+     "saved": 0.14989179790740742,
+     "cost": 0.2760598754259259,
+     "correct": 0.6888888888888889,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.15555555555555556,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 17,
+     "saved": 0.14989179790740742,
+     "cost": 0.2760598754259259,
+     "correct": 0.6888888888888889,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.15555555555555556,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 18,
+     "saved": 0.14989179790740742,
+     "cost": 0.2760598754259259,
+     "correct": 0.6888888888888889,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.15555555555555556,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 19,
+     "saved": 0.13907138679629633,
+     "cost": 0.286880286537037,
+     "correct": 0.711111111111111,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.15555555555555556,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 20,
+     "saved": 0.13907138679629633,
+     "cost": 0.286880286537037,
+     "correct": 0.711111111111111,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.15555555555555556,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 21,
+     "saved": 0.13147496975925926,
+     "cost": 0.2944767035740741,
+     "correct": 0.7222222222222222,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 22,
+     "saved": 0.13147496975925926,
+     "cost": 0.2944767035740741,
+     "correct": 0.7222222222222222,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 23,
+     "saved": 0.07507157346296295,
+     "cost": 0.3508800998703704,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 24,
+     "saved": 0.07507157346296295,
+     "cost": 0.3508800998703704,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 25,
+     "saved": 0.07507157346296295,
+     "cost": 0.3508800998703704,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 26,
+     "saved": 0.052212664574074086,
+     "cost": 0.37373900875925925,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8222222222222223
+    },
+    {
+     "acceptAt": 27,
+     "saved": 0.052212664574074086,
+     "cost": 0.37373900875925925,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8222222222222223
+    },
+    {
+     "acceptAt": 28,
+     "saved": 0.052212664574074086,
+     "cost": 0.37373900875925925,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8222222222222223
+    },
+    {
+     "acceptAt": 29,
+     "saved": 0.052212664574074086,
+     "cost": 0.37373900875925925,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8222222222222223
+    },
+    {
+     "acceptAt": 30,
+     "saved": 0.052212664574074086,
+     "cost": 0.37373900875925925,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8222222222222223
+    },
+    {
+     "acceptAt": 31,
+     "saved": 0.03576174383333336,
+     "cost": 0.3901899295,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 32,
+     "saved": 0.03576174383333336,
+     "cost": 0.3901899295,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 33,
+     "saved": 0.03576174383333336,
+     "cost": 0.3901899295,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 34,
+     "saved": 0.03576174383333336,
+     "cost": 0.3901899295,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 35,
+     "saved": 0.03576174383333336,
+     "cost": 0.3901899295,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 36,
+     "saved": -0.002643159129629591,
+     "cost": 0.4285948324629629,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9555555555555556
+    },
+    {
+     "acceptAt": 37,
+     "saved": -0.002643159129629591,
+     "cost": 0.4285948324629629,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9555555555555556
+    },
+    {
+     "acceptAt": 38,
+     "saved": -0.002643159129629591,
+     "cost": 0.4285948324629629,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9555555555555556
+    },
+    {
+     "acceptAt": 39,
+     "saved": -0.002643159129629591,
+     "cost": 0.4285948324629629,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9555555555555556
+    },
+    {
+     "acceptAt": 40,
+     "saved": -0.002643159129629591,
+     "cost": 0.4285948324629629,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9555555555555556
+    },
+    {
+     "acceptAt": 41,
+     "saved": -0.008132105796296252,
+     "cost": 0.4340837791296296,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9666666666666667
+    },
+    {
+     "acceptAt": 42,
+     "saved": -0.008132105796296252,
+     "cost": 0.4340837791296296,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9666666666666667
+    },
+    {
+     "acceptAt": 43,
+     "saved": -0.008132105796296252,
+     "cost": 0.4340837791296296,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9666666666666667
+    },
+    {
+     "acceptAt": 44,
+     "saved": -0.008132105796296252,
+     "cost": 0.4340837791296296,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9666666666666667
+    },
+    {
+     "acceptAt": 45,
+     "saved": -0.008132105796296252,
+     "cost": 0.4340837791296296,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9666666666666667
+    },
+    {
+     "acceptAt": 46,
+     "saved": -0.01312503172222218,
+     "cost": 0.4390767050555555,
+     "correct": 0.9037037037037037,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 47,
+     "saved": -0.01312503172222218,
+     "cost": 0.4390767050555555,
+     "correct": 0.9037037037037037,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 48,
+     "saved": -0.01312503172222218,
+     "cost": 0.4390767050555555,
+     "correct": 0.9037037037037037,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 49,
+     "saved": -0.01312503172222218,
+     "cost": 0.4390767050555555,
+     "correct": 0.9037037037037037,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 50,
+     "saved": -0.01312503172222218,
+     "cost": 0.4390767050555555,
+     "correct": 0.9037037037037037,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 51,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 52,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 53,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 54,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 55,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 56,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 57,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 58,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 59,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 60,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 61,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 62,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 63,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 64,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 65,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 66,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 67,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 68,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 69,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 70,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 71,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 72,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 73,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 74,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 75,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 76,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 77,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 78,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 79,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 80,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 81,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 82,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 83,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 84,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 85,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 86,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 87,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 88,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 89,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 90,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 91,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 92,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 93,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 94,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 95,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 96,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 97,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 98,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 99,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 100,
+     "saved": -0.017982876166666606,
+     "cost": 0.44393454949999994,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    }
+   ]
+  },
+  {
+   "check": "draft-read-by-claude-opus-5-5",
+   "view": "draft",
+   "judge": "claude-opus-5-5",
+   "rankingSkill": 0.6619559072922555,
+   "readCost": 0.03219231111111111,
+   "unreadable": 0,
+   "sweep": [
+    {
+     "acceptAt": 0,
+     "saved": 0.3767569993888889,
+     "cost": 0.04919467394444444,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 1,
+     "saved": 0.3767569993888889,
+     "cost": 0.04919467394444444,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 2,
+     "saved": 0.37303256605555557,
+     "cost": 0.05291910727777778,
+     "correct": 0.3333333333333333,
+     "shippedErrors": 0.6666666666666666,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.01111111111111111
+    },
+    {
+     "acceptAt": 3,
+     "saved": 0.3565068082777778,
+     "cost": 0.06944486505555554,
+     "correct": 0.3592592592592592,
+     "shippedErrors": 0.6333333333333333,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.04444444444444444
+    },
+    {
+     "acceptAt": 4,
+     "saved": 0.3220688171666667,
+     "cost": 0.10388285616666666,
+     "correct": 0.39259259259259255,
+     "shippedErrors": 0.6,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.1111111111111111
+    },
+    {
+     "acceptAt": 5,
+     "saved": 0.2985696038333333,
+     "cost": 0.1273820695,
+     "correct": 0.4444444444444444,
+     "shippedErrors": 0.5444444444444444,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.16666666666666666
+    },
+    {
+     "acceptAt": 6,
+     "saved": 0.2953503156851852,
+     "cost": 0.13060135764814815,
+     "correct": 0.45555555555555555,
+     "shippedErrors": 0.5333333333333333,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.17777777777777776
+    },
+    {
+     "acceptAt": 7,
+     "saved": 0.2764900830925926,
+     "cost": 0.14946159024074074,
+     "correct": 0.48518518518518516,
+     "shippedErrors": 0.5,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 8,
+     "saved": 0.2764900830925926,
+     "cost": 0.14946159024074074,
+     "correct": 0.48518518518518516,
+     "shippedErrors": 0.5,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 9,
+     "saved": 0.25537742753703707,
+     "cost": 0.1705742457962963,
+     "correct": 0.5148148148148148,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.26666666666666666
+    },
+    {
+     "acceptAt": 10,
+     "saved": 0.25537742753703707,
+     "cost": 0.1705742457962963,
+     "correct": 0.5148148148148148,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.26666666666666666
+    },
+    {
+     "acceptAt": 11,
+     "saved": 0.25537742753703707,
+     "cost": 0.1705742457962963,
+     "correct": 0.5148148148148148,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.26666666666666666
+    },
+    {
+     "acceptAt": 12,
+     "saved": 0.25537742753703707,
+     "cost": 0.1705742457962963,
+     "correct": 0.5148148148148148,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.26666666666666666
+    },
+    {
+     "acceptAt": 13,
+     "saved": 0.19958083494444448,
+     "cost": 0.22637083838888886,
+     "correct": 0.5814814814814814,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 14,
+     "saved": 0.19958083494444448,
+     "cost": 0.22637083838888886,
+     "correct": 0.5814814814814814,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 15,
+     "saved": 0.19958083494444448,
+     "cost": 0.22637083838888886,
+     "correct": 0.5814814814814814,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 16,
+     "saved": 0.19533038235185188,
+     "cost": 0.23062129098148146,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4
+    },
+    {
+     "acceptAt": 17,
+     "saved": 0.19533038235185188,
+     "cost": 0.23062129098148146,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4
+    },
+    {
+     "acceptAt": 18,
+     "saved": 0.19533038235185188,
+     "cost": 0.23062129098148146,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4
+    },
+    {
+     "acceptAt": 19,
+     "saved": 0.16948956975925927,
+     "cost": 0.25646210357407406,
+     "correct": 0.6518518518518518,
+     "shippedErrors": 0.3,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 20,
+     "saved": 0.16948956975925927,
+     "cost": 0.25646210357407406,
+     "correct": 0.6518518518518518,
+     "shippedErrors": 0.3,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 21,
+     "saved": 0.16948956975925927,
+     "cost": 0.25646210357407406,
+     "correct": 0.6518518518518518,
+     "shippedErrors": 0.3,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 22,
+     "saved": 0.16948956975925927,
+     "cost": 0.25646210357407406,
+     "correct": 0.6518518518518518,
+     "shippedErrors": 0.3,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 23,
+     "saved": 0.11393216827777775,
+     "cost": 0.3120195050555556,
+     "correct": 0.711111111111111,
+     "shippedErrors": 0.23333333333333334,
+     "needlessRedos": 0.14444444444444443,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 24,
+     "saved": 0.11393216827777775,
+     "cost": 0.3120195050555556,
+     "correct": 0.711111111111111,
+     "shippedErrors": 0.23333333333333334,
+     "needlessRedos": 0.14444444444444443,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 25,
+     "saved": 0.11393216827777775,
+     "cost": 0.3120195050555556,
+     "correct": 0.711111111111111,
+     "shippedErrors": 0.23333333333333334,
+     "needlessRedos": 0.14444444444444443,
+     "fallbacks": 0.5888888888888889
+    },
+    {
+     "acceptAt": 26,
+     "saved": 0.10089586753703705,
+     "cost": 0.3250558057962963,
+     "correct": 0.7296296296296296,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 27,
+     "saved": 0.10089586753703705,
+     "cost": 0.3250558057962963,
+     "correct": 0.7296296296296296,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 28,
+     "saved": 0.10089586753703705,
+     "cost": 0.3250558057962963,
+     "correct": 0.7296296296296296,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 29,
+     "saved": 0.08890947864814813,
+     "cost": 0.3370421946851852,
+     "correct": 0.7518518518518518,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6555555555555556
+    },
+    {
+     "acceptAt": 30,
+     "saved": 0.08890947864814813,
+     "cost": 0.3370421946851852,
+     "correct": 0.7518518518518518,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.16666666666666666,
+     "fallbacks": 0.6555555555555556
+    },
+    {
+     "acceptAt": 31,
+     "saved": 0.06612709494444446,
+     "cost": 0.35982457838888887,
+     "correct": 0.7851851851851851,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.711111111111111
+    },
+    {
+     "acceptAt": 32,
+     "saved": 0.06612709494444446,
+     "cost": 0.35982457838888887,
+     "correct": 0.7851851851851851,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.711111111111111
+    },
+    {
+     "acceptAt": 33,
+     "saved": 0.06240266161111113,
+     "cost": 0.3635490117222222,
+     "correct": 0.7962962962962963,
+     "shippedErrors": 0.14444444444444443,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 34,
+     "saved": 0.06240266161111113,
+     "cost": 0.3635490117222222,
+     "correct": 0.7962962962962963,
+     "shippedErrors": 0.14444444444444443,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 35,
+     "saved": 0.06240266161111113,
+     "cost": 0.3635490117222222,
+     "correct": 0.7962962962962963,
+     "shippedErrors": 0.14444444444444443,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 36,
+     "saved": 0.05117660901851856,
+     "cost": 0.3747750643148148,
+     "correct": 0.8222222222222223,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 37,
+     "saved": 0.05117660901851856,
+     "cost": 0.3747750643148148,
+     "correct": 0.8222222222222223,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 38,
+     "saved": 0.05117660901851856,
+     "cost": 0.3747750643148148,
+     "correct": 0.8222222222222223,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 39,
+     "saved": 0.05117660901851856,
+     "cost": 0.3747750643148148,
+     "correct": 0.8222222222222223,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 40,
+     "saved": 0.05117660901851856,
+     "cost": 0.3747750643148148,
+     "correct": 0.8222222222222223,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.18888888888888886,
+     "fallbacks": 0.7555555555555556
+    },
+    {
+     "acceptAt": 41,
+     "saved": 0.026240516425925953,
+     "cost": 0.3997111569074074,
+     "correct": 0.8555555555555556,
+     "shippedErrors": 0.06666666666666667,
+     "needlessRedos": 0.2,
+     "fallbacks": 0.8111111111111111
+    },
+    {
+     "acceptAt": 42,
+     "saved": 0.026240516425925953,
+     "cost": 0.3997111569074074,
+     "correct": 0.8555555555555556,
+     "shippedErrors": 0.06666666666666667,
+     "needlessRedos": 0.2,
+     "fallbacks": 0.8111111111111111
+    },
+    {
+     "acceptAt": 43,
+     "saved": 0.005255445314814866,
+     "cost": 0.42069622801851847,
+     "correct": 0.8629629629629629,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.8555555555555556
+    },
+    {
+     "acceptAt": 44,
+     "saved": 0.005255445314814866,
+     "cost": 0.42069622801851847,
+     "correct": 0.8629629629629629,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.8555555555555556
+    },
+    {
+     "acceptAt": 45,
+     "saved": 0.005255445314814866,
+     "cost": 0.42069622801851847,
+     "correct": 0.8629629629629629,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.23333333333333334,
+     "fallbacks": 0.8555555555555556
+    },
+    {
+     "acceptAt": 46,
+     "saved": -0.0042128583888888516,
+     "cost": 0.4301645317222222,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.24444444444444444,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 47,
+     "saved": -0.0042128583888888516,
+     "cost": 0.4301645317222222,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.24444444444444444,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 48,
+     "saved": -0.0042128583888888516,
+     "cost": 0.4301645317222222,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.24444444444444444,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 49,
+     "saved": -0.0042128583888888516,
+     "cost": 0.4301645317222222,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.24444444444444444,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 50,
+     "saved": -0.0042128583888888516,
+     "cost": 0.4301645317222222,
+     "correct": 0.8703703703703703,
+     "shippedErrors": 0.04444444444444444,
+     "needlessRedos": 0.24444444444444444,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 51,
+     "saved": -0.02308127320370368,
+     "cost": 0.449032946537037,
+     "correct": 0.9,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 52,
+     "saved": -0.02308127320370368,
+     "cost": 0.449032946537037,
+     "correct": 0.9,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 53,
+     "saved": -0.02769173246296297,
+     "cost": 0.4536434057962963,
+     "correct": 0.9,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9444444444444444
+    },
+    {
+     "acceptAt": 54,
+     "saved": -0.02769173246296297,
+     "cost": 0.4536434057962963,
+     "correct": 0.9,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9444444444444444
+    },
+    {
+     "acceptAt": 55,
+     "saved": -0.02769173246296297,
+     "cost": 0.4536434057962963,
+     "correct": 0.9,
+     "shippedErrors": 0.01111111111111111,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9444444444444444
+    },
+    {
+     "acceptAt": 56,
+     "saved": -0.04325944727777775,
+     "cost": 0.4692111206111111,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 57,
+     "saved": -0.04325944727777775,
+     "cost": 0.4692111206111111,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 58,
+     "saved": -0.04325944727777775,
+     "cost": 0.4692111206111111,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 59,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 60,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 61,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 62,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 63,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 64,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 65,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 66,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 67,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 68,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 69,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 70,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 71,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 72,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 73,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 74,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 75,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 76,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 77,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 78,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 79,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 80,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 81,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 82,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 83,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 84,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 85,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 86,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 87,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 88,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 89,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 90,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 91,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 92,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 93,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 94,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 95,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 96,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 97,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 98,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 99,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 100,
+     "saved": -0.049194673944444434,
+     "cost": 0.47514634727777777,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    }
+   ]
+  },
+  {
+   "check": "summary-read-by-claude-haiku-5-5",
+   "view": "summary",
+   "judge": "claude-haiku-5-5",
+   "rankingSkill": 0.6113623516110797,
+   "readCost": 0.0006185866666666666,
+   "unreadable": 0,
+   "sweep": [
+    {
+     "acceptAt": 0,
+     "saved": 0.40833072383333335,
+     "cost": 0.017620949499999997,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 1,
+     "saved": 0.40833072383333335,
+     "cost": 0.017620949499999997,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 2,
+     "saved": 0.40833072383333335,
+     "cost": 0.017620949499999997,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 3,
+     "saved": 0.40833072383333335,
+     "cost": 0.017620949499999997,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 4,
+     "saved": 0.36565927124074077,
+     "cost": 0.06029240209259259,
+     "correct": 0.3851851851851852,
+     "shippedErrors": 0.6,
+     "needlessRedos": 0.01111111111111111,
+     "fallbacks": 0.08888888888888888
+    },
+    {
+     "acceptAt": 5,
+     "saved": 0.3619238105,
+     "cost": 0.06402786283333332,
+     "correct": 0.3962962962962963,
+     "shippedErrors": 0.5888888888888889,
+     "needlessRedos": 0.01111111111111111,
+     "fallbacks": 0.1
+    },
+    {
+     "acceptAt": 6,
+     "saved": 0.3256996608703704,
+     "cost": 0.10025201246296296,
+     "correct": 0.4592592592592592,
+     "shippedErrors": 0.5222222222222223,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.18888888888888886
+    },
+    {
+     "acceptAt": 7,
+     "saved": 0.3256996608703704,
+     "cost": 0.10025201246296296,
+     "correct": 0.4592592592592592,
+     "shippedErrors": 0.5222222222222223,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.18888888888888886
+    },
+    {
+     "acceptAt": 8,
+     "saved": 0.3256996608703704,
+     "cost": 0.10025201246296296,
+     "correct": 0.4592592592592592,
+     "shippedErrors": 0.5222222222222223,
+     "needlessRedos": 0.03333333333333333,
+     "fallbacks": 0.18888888888888886
+    },
+    {
+     "acceptAt": 9,
+     "saved": 0.27248985642592594,
+     "cost": 0.1534618169074074,
+     "correct": 0.5259259259259259,
+     "shippedErrors": 0.4444444444444444,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.3222222222222222
+    },
+    {
+     "acceptAt": 10,
+     "saved": 0.27248985642592594,
+     "cost": 0.1534618169074074,
+     "correct": 0.5259259259259259,
+     "shippedErrors": 0.4444444444444444,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.3222222222222222
+    },
+    {
+     "acceptAt": 11,
+     "saved": 0.25054668012962966,
+     "cost": 0.1754049932037037,
+     "correct": 0.5518518518518518,
+     "shippedErrors": 0.4111111111111111,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.3777777777777777
+    },
+    {
+     "acceptAt": 12,
+     "saved": 0.25054668012962966,
+     "cost": 0.1754049932037037,
+     "correct": 0.5518518518518518,
+     "shippedErrors": 0.4111111111111111,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.3777777777777777
+    },
+    {
+     "acceptAt": 13,
+     "saved": 0.12321520012962961,
+     "cost": 0.3027364732037037,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.17777777777777776,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6555555555555556
+    },
+    {
+     "acceptAt": 14,
+     "saved": 0.12321520012962961,
+     "cost": 0.3027364732037037,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.17777777777777776,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6555555555555556
+    },
+    {
+     "acceptAt": 15,
+     "saved": 0.12321520012962961,
+     "cost": 0.3027364732037037,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.17777777777777776,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6555555555555556
+    },
+    {
+     "acceptAt": 16,
+     "saved": 0.094485233462963,
+     "cost": 0.33146643987037033,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.2,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 17,
+     "saved": 0.094485233462963,
+     "cost": 0.33146643987037033,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.2,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 18,
+     "saved": 0.094485233462963,
+     "cost": 0.33146643987037033,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.2,
+     "fallbacks": 0.7222222222222222
+    },
+    {
+     "acceptAt": 19,
+     "saved": 0.07348982531481485,
+     "cost": 0.3524618480185185,
+     "correct": 0.8111111111111111,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 20,
+     "saved": 0.07348982531481485,
+     "cost": 0.3524618480185185,
+     "correct": 0.8111111111111111,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 21,
+     "saved": 0.07348982531481485,
+     "cost": 0.3524618480185185,
+     "correct": 0.8111111111111111,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 22,
+     "saved": 0.07348982531481485,
+     "cost": 0.3524618480185185,
+     "correct": 0.8111111111111111,
+     "shippedErrors": 0.1111111111111111,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 23,
+     "saved": 0.044369042351851906,
+     "cost": 0.38158263098148143,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.08888888888888888,
+     "needlessRedos": 0.25555555555555554,
+     "fallbacks": 0.8444444444444444
+    },
+    {
+     "acceptAt": 24,
+     "saved": 0.044369042351851906,
+     "cost": 0.38158263098148143,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.08888888888888888,
+     "needlessRedos": 0.25555555555555554,
+     "fallbacks": 0.8444444444444444
+    },
+    {
+     "acceptAt": 25,
+     "saved": 0.044369042351851906,
+     "cost": 0.38158263098148143,
+     "correct": 0.825925925925926,
+     "shippedErrors": 0.08888888888888888,
+     "needlessRedos": 0.25555555555555554,
+     "fallbacks": 0.8444444444444444
+    },
+    {
+     "acceptAt": 26,
+     "saved": 0.024242408277777794,
+     "cost": 0.40170926505555554,
+     "correct": 0.8592592592592593,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 27,
+     "saved": 0.024242408277777794,
+     "cost": 0.40170926505555554,
+     "correct": 0.8592592592592593,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 28,
+     "saved": 0.024242408277777794,
+     "cost": 0.40170926505555554,
+     "correct": 0.8592592592592593,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 29,
+     "saved": 0.024242408277777794,
+     "cost": 0.40170926505555554,
+     "correct": 0.8592592592592593,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 30,
+     "saved": 0.024242408277777794,
+     "cost": 0.40170926505555554,
+     "correct": 0.8592592592592593,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 31,
+     "saved": 0.00807578087037042,
+     "cost": 0.4178758924629629,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 32,
+     "saved": 0.00807578087037042,
+     "cost": 0.4178758924629629,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 33,
+     "saved": 0.00807578087037042,
+     "cost": 0.4178758924629629,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 34,
+     "saved": 0.00807578087037042,
+     "cost": 0.4178758924629629,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 35,
+     "saved": 0.00807578087037042,
+     "cost": 0.4178758924629629,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 36,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 37,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 38,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 39,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 40,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 41,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 42,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 43,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 44,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 45,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 46,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 47,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 48,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 49,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 50,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 51,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 52,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 53,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 54,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 55,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 56,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 57,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 58,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 59,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 60,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 61,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 62,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 63,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 64,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 65,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 66,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 67,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 68,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 69,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 70,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 71,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 72,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 73,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 74,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 75,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 76,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 77,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 78,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 79,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 80,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 81,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 82,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 83,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 84,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 85,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 86,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 87,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 88,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 89,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 90,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 91,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 92,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 93,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 94,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 95,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 96,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 97,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 98,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 99,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 100,
+     "saved": -0.017620949499999983,
+     "cost": 0.4435726228333333,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    }
+   ]
+  },
+  {
+   "check": "transcript-read-by-claude-haiku-5-5",
+   "view": "transcript",
+   "judge": "claude-haiku-5-5",
+   "rankingSkill": 0.6195590729225551,
+   "readCost": 0.003142001111111111,
+   "unreadable": 10,
+   "sweep": [
+    {
+     "acceptAt": 0,
+     "saved": 0.40580730938888887,
+     "cost": 0.020144363944444445,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 1,
+     "saved": 0.35493793012962965,
+     "cost": 0.0710137432037037,
+     "correct": 0.362962962962963,
+     "shippedErrors": 0.6222222222222222,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.1111111111111111
+    },
+    {
+     "acceptAt": 2,
+     "saved": 0.35493793012962965,
+     "cost": 0.0710137432037037,
+     "correct": 0.362962962962963,
+     "shippedErrors": 0.6222222222222222,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.1111111111111111
+    },
+    {
+     "acceptAt": 3,
+     "saved": 0.3505453849444444,
+     "cost": 0.07540628838888888,
+     "correct": 0.36666666666666664,
+     "shippedErrors": 0.611111111111111,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.12222222222222222
+    },
+    {
+     "acceptAt": 4,
+     "saved": 0.3339573716111111,
+     "cost": 0.09199430172222223,
+     "correct": 0.3888888888888889,
+     "shippedErrors": 0.5888888888888889,
+     "needlessRedos": 0.06666666666666667,
+     "fallbacks": 0.15555555555555553
+    },
+    {
+     "acceptAt": 5,
+     "saved": 0.3170912308703704,
+     "cost": 0.10886044246296296,
+     "correct": 0.43333333333333335,
+     "shippedErrors": 0.5444444444444444,
+     "needlessRedos": 0.06666666666666667,
+     "fallbacks": 0.2
+    },
+    {
+     "acceptAt": 6,
+     "saved": 0.3093242745740741,
+     "cost": 0.11662739875925926,
+     "correct": 0.4444444444444444,
+     "shippedErrors": 0.5333333333333333,
+     "needlessRedos": 0.06666666666666667,
+     "fallbacks": 0.2111111111111111
+    },
+    {
+     "acceptAt": 7,
+     "saved": 0.30610498642592593,
+     "cost": 0.1198466869074074,
+     "correct": 0.45555555555555555,
+     "shippedErrors": 0.5222222222222223,
+     "needlessRedos": 0.06666666666666667,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 8,
+     "saved": 0.30610498642592593,
+     "cost": 0.1198466869074074,
+     "correct": 0.45555555555555555,
+     "shippedErrors": 0.5222222222222223,
+     "needlessRedos": 0.06666666666666667,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 9,
+     "saved": 0.28033565012962963,
+     "cost": 0.1456160232037037,
+     "correct": 0.5037037037037037,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.28888888888888886
+    },
+    {
+     "acceptAt": 10,
+     "saved": 0.28033565012962963,
+     "cost": 0.1456160232037037,
+     "correct": 0.5037037037037037,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.28888888888888886
+    },
+    {
+     "acceptAt": 11,
+     "saved": 0.26749022124074073,
+     "cost": 0.15846145209259258,
+     "correct": 0.5222222222222223,
+     "shippedErrors": 0.4444444444444444,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.31111111111111106
+    },
+    {
+     "acceptAt": 12,
+     "saved": 0.26749022124074073,
+     "cost": 0.15846145209259258,
+     "correct": 0.5222222222222223,
+     "shippedErrors": 0.4444444444444444,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.31111111111111106
+    },
+    {
+     "acceptAt": 13,
+     "saved": 0.24406135753703706,
+     "cost": 0.18189031579629628,
+     "correct": 0.5740740740740741,
+     "shippedErrors": 0.3888888888888889,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.36666666666666664
+    },
+    {
+     "acceptAt": 14,
+     "saved": 0.24406135753703706,
+     "cost": 0.18189031579629628,
+     "correct": 0.5740740740740741,
+     "shippedErrors": 0.3888888888888889,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.36666666666666664
+    },
+    {
+     "acceptAt": 15,
+     "saved": 0.24406135753703706,
+     "cost": 0.18189031579629628,
+     "correct": 0.5740740740740741,
+     "shippedErrors": 0.3888888888888889,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.36666666666666664
+    },
+    {
+     "acceptAt": 16,
+     "saved": 0.23720742642592596,
+     "cost": 0.18874424690740738,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 17,
+     "saved": 0.23720742642592596,
+     "cost": 0.18874424690740738,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 18,
+     "saved": 0.23720742642592596,
+     "cost": 0.18874424690740738,
+     "correct": 0.5925925925925927,
+     "shippedErrors": 0.36666666666666664,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.3888888888888889
+    },
+    {
+     "acceptAt": 19,
+     "saved": 0.23323875531481483,
+     "cost": 0.1927129180185185,
+     "correct": 0.6,
+     "shippedErrors": 0.3555555555555555,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.4
+    },
+    {
+     "acceptAt": 20,
+     "saved": 0.23323875531481483,
+     "cost": 0.1927129180185185,
+     "correct": 0.6,
+     "shippedErrors": 0.3555555555555555,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.4
+    },
+    {
+     "acceptAt": 21,
+     "saved": 0.23124266864814816,
+     "cost": 0.19470900468518518,
+     "correct": 0.611111111111111,
+     "shippedErrors": 0.3444444444444444,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.4111111111111111
+    },
+    {
+     "acceptAt": 22,
+     "saved": 0.23124266864814816,
+     "cost": 0.19470900468518518,
+     "correct": 0.611111111111111,
+     "shippedErrors": 0.3444444444444444,
+     "needlessRedos": 0.07777777777777777,
+     "fallbacks": 0.4111111111111111
+    },
+    {
+     "acceptAt": 23,
+     "saved": 0.20824695087037037,
+     "cost": 0.21770472246296296,
+     "correct": 0.6370370370370371,
+     "shippedErrors": 0.3111111111111111,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.45555555555555555
+    },
+    {
+     "acceptAt": 24,
+     "saved": 0.20824695087037037,
+     "cost": 0.21770472246296296,
+     "correct": 0.6370370370370371,
+     "shippedErrors": 0.3111111111111111,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.45555555555555555
+    },
+    {
+     "acceptAt": 25,
+     "saved": 0.20824695087037037,
+     "cost": 0.21770472246296296,
+     "correct": 0.6370370370370371,
+     "shippedErrors": 0.3111111111111111,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.45555555555555555
+    },
+    {
+     "acceptAt": 26,
+     "saved": 0.19790015975925926,
+     "cost": 0.22805151357407408,
+     "correct": 0.6555555555555554,
+     "shippedErrors": 0.28888888888888886,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 27,
+     "saved": 0.19790015975925926,
+     "cost": 0.22805151357407408,
+     "correct": 0.6555555555555554,
+     "shippedErrors": 0.28888888888888886,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 28,
+     "saved": 0.19790015975925926,
+     "cost": 0.22805151357407408,
+     "correct": 0.6555555555555554,
+     "shippedErrors": 0.28888888888888886,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 29,
+     "saved": 0.19790015975925926,
+     "cost": 0.22805151357407408,
+     "correct": 0.6555555555555554,
+     "shippedErrors": 0.28888888888888886,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 30,
+     "saved": 0.19790015975925926,
+     "cost": 0.22805151357407408,
+     "correct": 0.6555555555555554,
+     "shippedErrors": 0.28888888888888886,
+     "needlessRedos": 0.08888888888888888,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 31,
+     "saved": 0.18719310790740742,
+     "cost": 0.2387585654259259,
+     "correct": 0.6777777777777777,
+     "shippedErrors": 0.26666666666666666,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5111111111111111
+    },
+    {
+     "acceptAt": 32,
+     "saved": 0.18719310790740742,
+     "cost": 0.2387585654259259,
+     "correct": 0.6777777777777777,
+     "shippedErrors": 0.26666666666666666,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5111111111111111
+    },
+    {
+     "acceptAt": 33,
+     "saved": 0.18719310790740742,
+     "cost": 0.2387585654259259,
+     "correct": 0.6777777777777777,
+     "shippedErrors": 0.26666666666666666,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5111111111111111
+    },
+    {
+     "acceptAt": 34,
+     "saved": 0.18719310790740742,
+     "cost": 0.2387585654259259,
+     "correct": 0.6777777777777777,
+     "shippedErrors": 0.26666666666666666,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5111111111111111
+    },
+    {
+     "acceptAt": 35,
+     "saved": 0.18719310790740742,
+     "cost": 0.2387585654259259,
+     "correct": 0.6777777777777777,
+     "shippedErrors": 0.26666666666666666,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5111111111111111
+    },
+    {
+     "acceptAt": 36,
+     "saved": 0.15187721827777778,
+     "cost": 0.27407445505555555,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.5777777777777777
+    },
+    {
+     "acceptAt": 37,
+     "saved": 0.15187721827777778,
+     "cost": 0.27407445505555555,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.5777777777777777
+    },
+    {
+     "acceptAt": 38,
+     "saved": 0.15187721827777778,
+     "cost": 0.27407445505555555,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.5777777777777777
+    },
+    {
+     "acceptAt": 39,
+     "saved": 0.15187721827777778,
+     "cost": 0.27407445505555555,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.5777777777777777
+    },
+    {
+     "acceptAt": 40,
+     "saved": 0.15187721827777778,
+     "cost": 0.27407445505555555,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.2222222222222222,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.5777777777777777
+    },
+    {
+     "acceptAt": 41,
+     "saved": 0.13828627679629635,
+     "cost": 0.287665396537037,
+     "correct": 0.737037037037037,
+     "shippedErrors": 0.2,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 42,
+     "saved": 0.13828627679629635,
+     "cost": 0.287665396537037,
+     "correct": 0.737037037037037,
+     "shippedErrors": 0.2,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 43,
+     "saved": 0.12482314050000004,
+     "cost": 0.3011285328333333,
+     "correct": 0.7666666666666667,
+     "shippedErrors": 0.16666666666666666,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.6444444444444444
+    },
+    {
+     "acceptAt": 44,
+     "saved": 0.12482314050000004,
+     "cost": 0.3011285328333333,
+     "correct": 0.7666666666666667,
+     "shippedErrors": 0.16666666666666666,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.6444444444444444
+    },
+    {
+     "acceptAt": 45,
+     "saved": 0.12482314050000004,
+     "cost": 0.3011285328333333,
+     "correct": 0.7666666666666667,
+     "shippedErrors": 0.16666666666666666,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.6444444444444444
+    },
+    {
+     "acceptAt": 46,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 47,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 48,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 49,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 50,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 51,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 52,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 53,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 54,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 55,
+     "saved": 0.11088791753703708,
+     "cost": 0.31506375579629625,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 56,
+     "saved": 0.0689689990185185,
+     "cost": 0.35698267431481484,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 57,
+     "saved": 0.0689689990185185,
+     "cost": 0.35698267431481484,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 58,
+     "saved": 0.0689689990185185,
+     "cost": 0.35698267431481484,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 59,
+     "saved": 0.0689689990185185,
+     "cost": 0.35698267431481484,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 60,
+     "saved": 0.0689689990185185,
+     "cost": 0.35698267431481484,
+     "correct": 0.8037037037037037,
+     "shippedErrors": 0.12222222222222222,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.7777777777777778
+    },
+    {
+     "acceptAt": 61,
+     "saved": 0.048071207166666685,
+     "cost": 0.37788046616666665,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.25555555555555554,
+     "fallbacks": 0.8333333333333334
+    },
+    {
+     "acceptAt": 62,
+     "saved": 0.048071207166666685,
+     "cost": 0.37788046616666665,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.25555555555555554,
+     "fallbacks": 0.8333333333333334
+    },
+    {
+     "acceptAt": 63,
+     "saved": 0.03650937087037037,
+     "cost": 0.38944230246296296,
+     "correct": 0.8296296296296296,
+     "shippedErrors": 0.08888888888888888,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 64,
+     "saved": 0.03650937087037037,
+     "cost": 0.38944230246296296,
+     "correct": 0.8296296296296296,
+     "shippedErrors": 0.08888888888888888,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 65,
+     "saved": 0.03228993827777776,
+     "cost": 0.3936617350555556,
+     "correct": 0.8407407407407407,
+     "shippedErrors": 0.07777777777777777,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 66,
+     "saved": 0.03228993827777776,
+     "cost": 0.3936617350555556,
+     "correct": 0.8407407407407407,
+     "shippedErrors": 0.07777777777777777,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.8777777777777778
+    },
+    {
+     "acceptAt": 67,
+     "saved": 0.023365743462962996,
+     "cost": 0.40258592987037034,
+     "correct": 0.8518518518518517,
+     "shippedErrors": 0.06666666666666667,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 68,
+     "saved": 0.023365743462962996,
+     "cost": 0.40258592987037034,
+     "correct": 0.8518518518518517,
+     "shippedErrors": 0.06666666666666667,
+     "needlessRedos": 0.28888888888888886,
+     "fallbacks": 0.9
+    },
+    {
+     "acceptAt": 69,
+     "saved": 0.014269350129629654,
+     "cost": 0.4116823232037037,
+     "correct": 0.8629629629629629,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9222222222222223
+    },
+    {
+     "acceptAt": 70,
+     "saved": 0.014269350129629654,
+     "cost": 0.4116823232037037,
+     "correct": 0.8629629629629629,
+     "shippedErrors": 0.05555555555555555,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9222222222222223
+    },
+    {
+     "acceptAt": 71,
+     "saved": 0.007144028648148171,
+     "cost": 0.41880764468518517,
+     "correct": 0.8851851851851851,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9444444444444444
+    },
+    {
+     "acceptAt": 72,
+     "saved": 0.007144028648148171,
+     "cost": 0.41880764468518517,
+     "correct": 0.8851851851851851,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9444444444444444
+    },
+    {
+     "acceptAt": 73,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 74,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 75,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 76,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 77,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 78,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 79,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 80,
+     "saved": -0.012377407648148153,
+     "cost": 0.4383290809814815,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3111111111111111,
+     "fallbacks": 0.9888888888888889
+    },
+    {
+     "acceptAt": 81,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 82,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 83,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 84,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 85,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 86,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 87,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 88,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 89,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 90,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 91,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 92,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 93,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 94,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 95,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 96,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 97,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 98,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 99,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 100,
+     "saved": -0.020144363944444466,
+     "cost": 0.4460960372777778,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    }
+   ]
+  },
+  {
+   "check": "transcript-read-by-claude-opus-5-5",
+   "view": "transcript",
+   "judge": "claude-opus-5-5",
+   "rankingSkill": 0.7665347654041832,
+   "readCost": 0.10306826666666667,
+   "unreadable": 0,
+   "sweep": [
+    {
+     "acceptAt": 0,
+     "saved": 0.30588104383333337,
+     "cost": 0.1200706295,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 1,
+     "saved": 0.30588104383333337,
+     "cost": 0.1200706295,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 2,
+     "saved": 0.30588104383333337,
+     "cost": 0.1200706295,
+     "correct": 0.3222222222222222,
+     "shippedErrors": 0.6777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.0
+    },
+    {
+     "acceptAt": 3,
+     "saved": 0.2915660793888889,
+     "cost": 0.13438559394444444,
+     "correct": 0.34814814814814815,
+     "shippedErrors": 0.6444444444444444,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.03333333333333333
+    },
+    {
+     "acceptAt": 4,
+     "saved": 0.26231756753703706,
+     "cost": 0.16363410579629628,
+     "correct": 0.4037037037037037,
+     "shippedErrors": 0.5888888888888889,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.08888888888888888
+    },
+    {
+     "acceptAt": 5,
+     "saved": 0.23687652605555556,
+     "cost": 0.18907514727777777,
+     "correct": 0.4814814814814815,
+     "shippedErrors": 0.5111111111111111,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.16666666666666666
+    },
+    {
+     "acceptAt": 6,
+     "saved": 0.23687652605555556,
+     "cost": 0.18907514727777777,
+     "correct": 0.4814814814814815,
+     "shippedErrors": 0.5111111111111111,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.16666666666666666
+    },
+    {
+     "acceptAt": 7,
+     "saved": 0.23109695790740742,
+     "cost": 0.19485471542592592,
+     "correct": 0.4925925925925926,
+     "shippedErrors": 0.5,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.17777777777777776
+    },
+    {
+     "acceptAt": 8,
+     "saved": 0.23109695790740742,
+     "cost": 0.19485471542592592,
+     "correct": 0.4925925925925926,
+     "shippedErrors": 0.5,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.17777777777777776
+    },
+    {
+     "acceptAt": 9,
+     "saved": 0.2180355742037037,
+     "cost": 0.20791609912962963,
+     "correct": 0.5259259259259259,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.2111111111111111
+    },
+    {
+     "acceptAt": 10,
+     "saved": 0.2180355742037037,
+     "cost": 0.20791609912962963,
+     "correct": 0.5259259259259259,
+     "shippedErrors": 0.4666666666666667,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.2111111111111111
+    },
+    {
+     "acceptAt": 11,
+     "saved": 0.21364302901851853,
+     "cost": 0.2123086443148148,
+     "correct": 0.5296296296296297,
+     "shippedErrors": 0.45555555555555555,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 12,
+     "saved": 0.21364302901851853,
+     "cost": 0.2123086443148148,
+     "correct": 0.5296296296296297,
+     "shippedErrors": 0.45555555555555555,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.2222222222222222
+    },
+    {
+     "acceptAt": 13,
+     "saved": 0.18288207642592594,
+     "cost": 0.2430695969074074,
+     "correct": 0.5703703703703703,
+     "shippedErrors": 0.4,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.27777777777777773
+    },
+    {
+     "acceptAt": 14,
+     "saved": 0.18288207642592594,
+     "cost": 0.2430695969074074,
+     "correct": 0.5703703703703703,
+     "shippedErrors": 0.4,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.27777777777777773
+    },
+    {
+     "acceptAt": 15,
+     "saved": 0.18288207642592594,
+     "cost": 0.2430695969074074,
+     "correct": 0.5703703703703703,
+     "shippedErrors": 0.4,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.27777777777777773
+    },
+    {
+     "acceptAt": 16,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 17,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 18,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 19,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 20,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 21,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 22,
+     "saved": 0.17278938161111113,
+     "cost": 0.2531622917222222,
+     "correct": 0.5888888888888889,
+     "shippedErrors": 0.3777777777777777,
+     "needlessRedos": 0.0,
+     "fallbacks": 0.3
+    },
+    {
+     "acceptAt": 23,
+     "saved": 0.10851827272222225,
+     "cost": 0.3174334006111111,
+     "correct": 0.674074074074074,
+     "shippedErrors": 0.27777777777777773,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4444444444444444
+    },
+    {
+     "acceptAt": 24,
+     "saved": 0.10851827272222225,
+     "cost": 0.3174334006111111,
+     "correct": 0.674074074074074,
+     "shippedErrors": 0.27777777777777773,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4444444444444444
+    },
+    {
+     "acceptAt": 25,
+     "saved": 0.10851827272222225,
+     "cost": 0.3174334006111111,
+     "correct": 0.674074074074074,
+     "shippedErrors": 0.27777777777777773,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4444444444444444
+    },
+    {
+     "acceptAt": 26,
+     "saved": 0.10227173346296298,
+     "cost": 0.32367993987037036,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 27,
+     "saved": 0.10227173346296298,
+     "cost": 0.32367993987037036,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 28,
+     "saved": 0.10227173346296298,
+     "cost": 0.32367993987037036,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 29,
+     "saved": 0.10227173346296298,
+     "cost": 0.32367993987037036,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 30,
+     "saved": 0.10227173346296298,
+     "cost": 0.32367993987037036,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.04444444444444444,
+     "fallbacks": 0.4666666666666667
+    },
+    {
+     "acceptAt": 31,
+     "saved": 0.09849838457407406,
+     "cost": 0.3274532887592593,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 32,
+     "saved": 0.09849838457407406,
+     "cost": 0.3274532887592593,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 33,
+     "saved": 0.09849838457407406,
+     "cost": 0.3274532887592593,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 34,
+     "saved": 0.09849838457407406,
+     "cost": 0.3274532887592593,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 35,
+     "saved": 0.09849838457407406,
+     "cost": 0.3274532887592593,
+     "correct": 0.6962962962962963,
+     "shippedErrors": 0.25555555555555554,
+     "needlessRedos": 0.05555555555555555,
+     "fallbacks": 0.47777777777777775
+    },
+    {
+     "acceptAt": 36,
+     "saved": 0.07499251198148155,
+     "cost": 0.3509591613518518,
+     "correct": 0.7074074074074074,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 37,
+     "saved": 0.07499251198148155,
+     "cost": 0.3509591613518518,
+     "correct": 0.7074074074074074,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 38,
+     "saved": 0.07499251198148155,
+     "cost": 0.3509591613518518,
+     "correct": 0.7074074074074074,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 39,
+     "saved": 0.07499251198148155,
+     "cost": 0.3509591613518518,
+     "correct": 0.7074074074074074,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 40,
+     "saved": 0.07499251198148155,
+     "cost": 0.3509591613518518,
+     "correct": 0.7074074074074074,
+     "shippedErrors": 0.24444444444444444,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5333333333333333
+    },
+    {
+     "acceptAt": 41,
+     "saved": 0.07013466753703707,
+     "cost": 0.35581700579629627,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.23333333333333334,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5444444444444444
+    },
+    {
+     "acceptAt": 42,
+     "saved": 0.07013466753703707,
+     "cost": 0.35581700579629627,
+     "correct": 0.7148148148148148,
+     "shippedErrors": 0.23333333333333334,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5444444444444444
+    },
+    {
+     "acceptAt": 43,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 44,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 45,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 46,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 47,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 48,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 49,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 50,
+     "saved": 0.05852327568518517,
+     "cost": 0.36742839764814816,
+     "correct": 0.7333333333333333,
+     "shippedErrors": 0.2111111111111111,
+     "needlessRedos": 0.1,
+     "fallbacks": 0.5666666666666667
+    },
+    {
+     "acceptAt": 51,
+     "saved": 0.04479802383333337,
+     "cost": 0.38115364949999997,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.6
+    },
+    {
+     "acceptAt": 52,
+     "saved": 0.04479802383333337,
+     "cost": 0.38115364949999997,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.6
+    },
+    {
+     "acceptAt": 53,
+     "saved": 0.04479802383333337,
+     "cost": 0.38115364949999997,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.6
+    },
+    {
+     "acceptAt": 54,
+     "saved": 0.04479802383333337,
+     "cost": 0.38115364949999997,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.6
+    },
+    {
+     "acceptAt": 55,
+     "saved": 0.04479802383333337,
+     "cost": 0.38115364949999997,
+     "correct": 0.7555555555555556,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.1111111111111111,
+     "fallbacks": 0.6
+    },
+    {
+     "acceptAt": 56,
+     "saved": 0.040405478648148196,
+     "cost": 0.38554619468518514,
+     "correct": 0.7481481481481481,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 57,
+     "saved": 0.040405478648148196,
+     "cost": 0.38554619468518514,
+     "correct": 0.7481481481481481,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 58,
+     "saved": 0.040405478648148196,
+     "cost": 0.38554619468518514,
+     "correct": 0.7481481481481481,
+     "shippedErrors": 0.18888888888888886,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.611111111111111
+    },
+    {
+     "acceptAt": 59,
+     "saved": 0.03124807346296299,
+     "cost": 0.39470359987037035,
+     "correct": 0.7666666666666667,
+     "shippedErrors": 0.16666666666666666,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 60,
+     "saved": 0.03124807346296299,
+     "cost": 0.39470359987037035,
+     "correct": 0.7666666666666667,
+     "shippedErrors": 0.16666666666666666,
+     "needlessRedos": 0.12222222222222222,
+     "fallbacks": 0.6333333333333333
+    },
+    {
+     "acceptAt": 61,
+     "saved": 0.020633355685185206,
+     "cost": 0.40531831764814813,
+     "correct": 0.774074074074074,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.6555555555555554
+    },
+    {
+     "acceptAt": 62,
+     "saved": 0.020633355685185206,
+     "cost": 0.40531831764814813,
+     "correct": 0.774074074074074,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.13333333333333333,
+     "fallbacks": 0.6555555555555554
+    },
+    {
+     "acceptAt": 63,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 64,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 65,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 66,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 67,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 68,
+     "saved": 0.010897125314814848,
+     "cost": 0.4150545480185185,
+     "correct": 0.7703703703703704,
+     "shippedErrors": 0.15555555555555553,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6777777777777777
+    },
+    {
+     "acceptAt": 69,
+     "saved": 0.006928454203703749,
+     "cost": 0.4190232191296296,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.14444444444444443,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6888888888888888
+    },
+    {
+     "acceptAt": 70,
+     "saved": 0.006928454203703749,
+     "cost": 0.4190232191296296,
+     "correct": 0.7777777777777778,
+     "shippedErrors": 0.14444444444444443,
+     "needlessRedos": 0.15555555555555553,
+     "fallbacks": 0.6888888888888888
+    },
+    {
+     "acceptAt": 71,
+     "saved": -0.00785093320370367,
+     "cost": 0.433802606537037,
+     "correct": 0.788888888888889,
+     "shippedErrors": 0.13333333333333333,
+     "needlessRedos": 0.17777777777777776,
+     "fallbacks": 0.7222222222222221
+    },
+    {
+     "acceptAt": 72,
+     "saved": -0.00785093320370367,
+     "cost": 0.433802606537037,
+     "correct": 0.788888888888889,
+     "shippedErrors": 0.13333333333333333,
+     "needlessRedos": 0.17777777777777776,
+     "fallbacks": 0.7222222222222221
+    },
+    {
+     "acceptAt": 73,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 74,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 75,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 76,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 77,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 78,
+     "saved": -0.03748187987037033,
+     "cost": 0.46343355320370366,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2111111111111111,
+     "fallbacks": 0.788888888888889
+    },
+    {
+     "acceptAt": 79,
+     "saved": -0.04341710653703701,
+     "cost": 0.46936877987037035,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.8
+    },
+    {
+     "acceptAt": 80,
+     "saved": -0.04341710653703701,
+     "cost": 0.46936877987037035,
+     "correct": 0.8185185185185184,
+     "shippedErrors": 0.1,
+     "needlessRedos": 0.2222222222222222,
+     "fallbacks": 0.8
+    },
+    {
+     "acceptAt": 81,
+     "saved": -0.06941088653703703,
+     "cost": 0.49536255987037037,
+     "correct": 0.837037037037037,
+     "shippedErrors": 0.07777777777777777,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 82,
+     "saved": -0.06941088653703703,
+     "cost": 0.49536255987037037,
+     "correct": 0.837037037037037,
+     "shippedErrors": 0.07777777777777777,
+     "needlessRedos": 0.26666666666666666,
+     "fallbacks": 0.8666666666666667
+    },
+    {
+     "acceptAt": 83,
+     "saved": -0.09214038209259251,
+     "cost": 0.5180920554259258,
+     "correct": 0.8814814814814814,
+     "shippedErrors": 0.03333333333333333,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9222222222222223
+    },
+    {
+     "acceptAt": 84,
+     "saved": -0.09516721616666662,
+     "cost": 0.5211188895,
+     "correct": 0.8925925925925926,
+     "shippedErrors": 0.02222222222222222,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 85,
+     "saved": -0.09516721616666662,
+     "cost": 0.5211188895,
+     "correct": 0.8925925925925926,
+     "shippedErrors": 0.02222222222222222,
+     "needlessRedos": 0.2777777777777778,
+     "fallbacks": 0.9333333333333333
+    },
+    {
+     "acceptAt": 86,
+     "saved": -0.11069695024074072,
+     "cost": 0.5366486235740741,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9777777777777777
+    },
+    {
+     "acceptAt": 87,
+     "saved": -0.11069695024074072,
+     "cost": 0.5366486235740741,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9777777777777777
+    },
+    {
+     "acceptAt": 88,
+     "saved": -0.11069695024074072,
+     "cost": 0.5366486235740741,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3,
+     "fallbacks": 0.9777777777777777
+    },
+    {
+     "acceptAt": 89,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 90,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 91,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 92,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 93,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 94,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 95,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 96,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 97,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 98,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 99,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    },
+    {
+     "acceptAt": 100,
+     "saved": -0.12007062950000008,
+     "cost": 0.5460223028333334,
+     "correct": 0.9111111111111111,
+     "shippedErrors": 0.0,
+     "needlessRedos": 0.3222222222222222,
+     "fallbacks": 1.0
+    }
+   ]
+  }
+ ],
  "tasks": [
   {
    "task": "finance.budget_reallocation",
@@ -245,6 +4842,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.4,
+    0.13333333333333341,
+    0.03333333333333344,
+    0.004761904761904745,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -265,6 +4873,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.09999999999999998,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -285,6 +4904,17 @@
     true,
     true,
     false
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -305,6 +4935,17 @@
     true,
     true,
     false
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -325,6 +4966,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.7,
+    0.4666666666666667,
+    0.29166666666666674,
+    0.16666666666666663,
+    0.08333333333333337,
+    0.03333333333333344,
+    0.008333333333333415,
+    0.0,
+    0.0
    ]
   },
   {
@@ -345,6 +4997,17 @@
     false,
     false,
     true
+   ],
+   "handed": [
+    0.19999999999999996,
+    0.022222222222222143,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -365,6 +5028,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.09999999999999998,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -385,6 +5059,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.09999999999999998,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -405,6 +5090,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -425,6 +5121,17 @@
     true,
     true,
     false
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -445,6 +5152,17 @@
     true,
     false,
     true
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -465,6 +5183,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.29999999999999993,
+    0.06666666666666676,
+    0.008333333333333193,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -485,6 +5214,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.29999999999999993,
+    0.06666666666666676,
+    0.008333333333333193,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -505,6 +5245,17 @@
     false,
     true,
     true
+   ],
+   "handed": [
+    0.09999999999999998,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -525,6 +5276,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -545,6 +5307,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.19999999999999996,
+    0.022222222222222143,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -565,6 +5338,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.4,
+    0.13333333333333341,
+    0.03333333333333344,
+    0.004761904761904745,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -585,6 +5369,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.8999999999999999,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.3999999999999999,
+    0.30000000000000004,
+    0.19999999999999996,
+    0.09999999999999998
    ]
   },
   {
@@ -605,6 +5400,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.29999999999999993,
+    0.06666666666666676,
+    0.008333333333333193,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -625,6 +5431,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -645,6 +5462,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.4,
+    0.13333333333333341,
+    0.03333333333333344,
+    0.004761904761904745,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -665,6 +5493,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -685,6 +5524,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
    ]
   },
   {
@@ -705,6 +5555,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.8999999999999999,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.3999999999999999,
+    0.30000000000000004,
+    0.19999999999999996,
+    0.09999999999999998
    ]
   },
   {
@@ -725,6 +5586,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.6,
+    0.33333333333333337,
+    0.16666666666666674,
+    0.0714285714285714,
+    0.023809523809523725,
+    0.004761904761904745,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -745,6 +5617,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.19999999999999996,
+    0.022222222222222143,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -765,6 +5648,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.5,
+    0.2222222222222222,
+    0.08333333333333337,
+    0.023809523809523725,
+    0.003968253968253954,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -785,6 +5679,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.09999999999999998,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -805,6 +5710,17 @@
     true,
     true,
     true
+   ],
+   "handed": [
+    0.5,
+    0.2222222222222222,
+    0.08333333333333337,
+    0.023809523809523725,
+    0.003968253968253954,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ]
   },
   {
@@ -825,6 +5741,17 @@
     true,
     true,
     false
+   ],
+   "handed": [
+    0.8999999999999999,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.3999999999999999,
+    0.30000000000000004,
+    0.19999999999999996,
+    0.09999999999999998
    ]
   }
  ],

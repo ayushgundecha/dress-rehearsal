@@ -40,7 +40,7 @@ const VIEW_LABELS = {
   transcript: "the whole session",
 } as const;
 
-export function conductorLabel(conductor: Conductor): string {
+export function conductorLabel(conductor: Pick<Conductor, "judge" | "view">): string {
   return `${modelName(conductor.judge)} reads ${VIEW_LABELS[conductor.view]}`;
 }
 
